@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.1.0",
+  "id": "signature.example.synth_pad",
+  "version": "0.1.0",
+  "name": "Generic synthetic pad — design example",
+  "family": "synth",
+  "role_defaults": [
+    "sustained_harmony"
+  ],
+  "range_midi": {
+    "min": 36,
+    "max": 96
+  },
+  "max_polyphony": 8,
+  "playability_mode": "electronic",
+  "articulations": [
+    "sustain",
+    "short"
+  ],
+  "mapping": {
+    "mode": "neutral",
+    "channel": 1,
+    "emit_program_changes": false
+  },
+  "readiness": "draft"
+}

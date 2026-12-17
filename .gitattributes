@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# The documentation manifest hashes the original CSV files with CRLF endings.
+docs/**/*.csv -text whitespace=cr-at-eol
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.mid binary
+*.midi binary
+*.wav binary
+*.zip binary

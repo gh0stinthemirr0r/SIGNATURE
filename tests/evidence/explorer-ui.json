@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-07",
+  "surface": "Local Vite browser; separate test harness for populated score",
+  "passed": [
+    "application icon and empty state visible",
+    "desktop 1280x900 layout and narrow layout inspected",
+    "Pad selection: 52 notes",
+    "Chorus Pad selection: 40 notes, quarters 16-48",
+    "Revision callback: 16 to 48; part.pad",
+    "4x zoom: quarters 16-24",
+    "Position 100: quarters 40-48",
+    "Constellation rotation control rendered without graphics fallback"
+  ],
+  "not_verified": [
+    "native WebView2 interaction",
+    "DAW interaction",
+    "musical listening"
+  ]
+}

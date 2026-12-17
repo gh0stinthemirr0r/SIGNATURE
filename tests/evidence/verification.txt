@@ -1,0 +1,159 @@
+COMMAND: ctest --test-dir build -C Release --output-on-failure
+EXIT: 0
+SECONDS: 8.698
+Test project <workspace>/build
+    Start 1: kernel
+1/2 Test #1: kernel ...........................   Passed    0.77 sec
+    Start 2: runtime
+2/2 Test #2: runtime ..........................   Passed    7.79 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   8.57 sec
+
+COMMAND: python tests/acceptance.py
+EXIT: 0
+SECONDS: 17.035
+{
+  "scope": "Native CLI tests only; not FL Studio or musical listening validation",
+  "results": [
+    {
+      "test": "Python Fraction arithmetic oracle",
+      "cases": 160,
+      "status": "passed"
+    },
+    {
+      "test": "Authored fixture: independent round trip, isolation, alignment, deterministic re-export",
+      "parts": 3,
+      "status": "passed"
+    },
+    {
+      "test": "Pickups, silent parts, rearticulation ordering, CC64, hostile display name, overwrite rejection",
+      "status": "passed"
+    },
+    {
+      "test": "Unrepresentable PPQ and invalid MIDI values rejected",
+      "status": "passed"
+    },
+    {
+      "test": "40-bar mixed-meter eight-part generation, baseline schema, independent MIDI reconstruction",
+      "notes": 1450,
+      "status": "passed"
+    },
+    {
+      "test": "12-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 945,
+      "generation_seconds": 0.2,
+      "export_seconds": 0.296
+    },
+    {
+      "test": "32-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 2660,
+      "generation_seconds": 0.389,
+      "export_seconds": 0.72
+    },
+    {
+      "test": "64-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 5320,
+      "generation_seconds": 0.779,
+      "export_seconds": 1.394
+    }
+  ]
+}
+
+COMMAND: python tests/harmony.py
+EXIT: 0
+SECONDS: 12.194
+16 harmonic cases passed: 3/4/5-note chords, velocity variation, monophonic bass, repeatability, exact MIDI round trips.
+
+COMMAND: python tests/studio.py
+EXIT: 0
+SECONDS: 9.430
+Studio controls, section isolation, exact mixed-meter swing and MIDI round trips passed.
+
+COMMAND: node tests/studio.mjs
+EXIT: 0
+SECONDS: 0.323
+Studio recipes, randomization, swing, seeded harmony, triad spelling and per-section cycles passed.
+
+COMMAND: node tests/exploration.mjs
+EXIT: 0
+SECONDS: 0.293
+Explorer: overlap boundaries, part isolation, pitch counts, velocity, range and empty state passed.
+
+COMMAND: node tests/workspace.mjs
+EXIT: 0
+SECONDS: 0.279
+Exact revision boundaries, scoped playback, roster changes and event comparisons passed.
+
+COMMAND: node tests/structure.mjs
+EXIT: 0
+SECONDS: 24.113
+48 consecutive randomizations changed BPM and global meter, obeyed the section-meter option, and passed native composition.
+
+COMMAND: node tests/keys.mjs
+EXIT: 0
+SECONDS: 0.271
+Key randomization and legacy migration checks passed.
+
+COMMAND: npm.cmd --prefix ui run check
+EXIT: 0
+SECONDS: 13.175
+
+> signature-workspace@0.1.0 check
+> svelte-check --tsconfig ./tsconfig.json
+
+Loading svelte-check in workspace: <workspace>\ui
+Getting Svelte diagnostics...
+
+svelte-check found 0 errors and 0 warnings
+
+COMMAND: cargo test --locked
+EXIT: 0
+SECONDS: 0.925
+
+running 7 tests
+test tests::budget ... ok
+test tests::incomplete ... ok
+test tests::range ... ok
+test tests::refusal ... ok
+test tests::rejects_privileged_operations ... ok
+test tests::valid_edit ... ok
+test tests::rejects_unexpected_fields ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.61s
+     Running unittests src\main.rs (target\debug\deps\signature_workshop-ca0793f9c0c115fb.exe)
+
+COMMAND: cargo clippy --locked -- -D warnings
+EXIT: 0
+SECONDS: 4.771
+    Checking signature-workshop v0.1.0 (<workspace>\services\workshop)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.23s
+
+COMMAND: python tools/collect-notices.py --check
+EXIT: 0
+SECONDS: 2.721
+Collected notices for 93 Rust crates.
+
+COMMAND: python docs/tools/validate_docs.py
+EXIT: 0
+SECONDS: 1.664
+PASSED JSON readability: 30 JSON files parsed.
+PASSED Schemas and examples: 8 schemas valid; 9 example/schema pairs passed.
+PASSED Negative contract cases: Combined/grouped export modes and three invalid rational encodings rejected.
+PASSED Full-song arithmetic: 52 bars / 8 sections / 9 parts / 194 quarter units / 740/7 seconds verified.
+PASSED Score and patch semantics: 14 authored fixture notes and pitch-only patch semantics checked.
+PASSED Independent MIDI reconstruction: 3 Type 0 files independently decoded; exact isolated notes, shared maps/origin/end, hashes and tempo precision verified.
+PASSED Catalog readiness: 566 distinct-within-catalog candidates remain explicitly unresearched.
+PASSED Requirement/phase traceability: 50 requirements / 24 features / 11 acyclic phases linked; product tests remain not run.
+PASSED Local documentation links: 129 local Markdown links resolve within docs.
+PASSED Inert example package: Inert draft package references real local files and claims no executable support.
+
+10/10 documentation checks passed. No product/FL tests were run.
+
+ALL LISTED CHECKS PASSED. No FL Studio, live provider, musical-listening or UI interaction pass is implied.

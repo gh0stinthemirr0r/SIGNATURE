@@ -1,0 +1,49 @@
+{
+  "scope": "Native CLI tests only; not FL Studio or musical listening validation",
+  "results": [
+    {
+      "test": "Python Fraction arithmetic oracle",
+      "cases": 160,
+      "status": "passed"
+    },
+    {
+      "test": "Authored fixture: independent round trip, isolation, alignment, deterministic re-export",
+      "parts": 3,
+      "status": "passed"
+    },
+    {
+      "test": "Pickups, silent parts, rearticulation ordering, CC64, hostile display name, overwrite rejection",
+      "status": "passed"
+    },
+    {
+      "test": "Unrepresentable PPQ and invalid MIDI values rejected",
+      "status": "passed"
+    },
+    {
+      "test": "40-bar mixed-meter eight-part generation, baseline schema, independent MIDI reconstruction",
+      "notes": 1450,
+      "status": "passed"
+    },
+    {
+      "test": "12-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 945,
+      "generation_seconds": 0.2,
+      "export_seconds": 0.296
+    },
+    {
+      "test": "32-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 2660,
+      "generation_seconds": 0.389,
+      "export_seconds": 0.72
+    },
+    {
+      "test": "64-part technical capacity (not listening/host certification)",
+      "status": "passed",
+      "notes": 5320,
+      "generation_seconds": 0.779,
+      "export_seconds": 1.394
+    }
+  ]
+}

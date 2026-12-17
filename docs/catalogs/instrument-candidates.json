@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "instrument.kick",
+    "name": "Kick",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.snare",
+    "name": "Snare",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.rimshot",
+    "name": "Rimshot",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.clap",
+    "name": "Clap",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.closed-hi-hat",
+    "name": "Closed hi-hat",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.open-hi-hat",
+    "name": "Open hi-hat",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.pedal-hi-hat",
+    "name": "Pedal hi-hat",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.ride-cymbal",
+    "name": "Ride cymbal",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.crash-cymbal",
+    "name": "Crash cymbal",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.splash-cymbal",
+    "name": "Splash cymbal",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.china-cymbal",
+    "name": "China cymbal",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.rack-tom",
+    "name": "Rack tom",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.floor-tom",
+    "name": "Floor tom",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.electronic-percussion",
+    "name": "Electronic percussion",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.shaker",
+    "name": "Shaker",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tambourine",
+    "name": "Tambourine",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.cowbell",
+    "name": "Cowbell",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.claves",
+    "name": "Claves",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.woodblock",
+    "name": "Woodblock",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.congas",
+    "name": "Congas",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.bongos",
+    "name": "Bongos",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.timbales",
+    "name": "Timbales",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.cajon",
+    "name": "Cajon",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.djembe",
+    "name": "Djembe",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.frame-drum",
+    "name": "Frame drum",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.taiko",
+    "name": "Taiko",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tabla",
+    "name": "Tabla",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.darbuka",
+    "name": "Darbuka",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.brush-snare",
+    "name": "Brush snare",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.handclap-layer",
+    "name": "Handclap layer",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.full-drum-kit",
+    "name": "Full drum kit",
+    "navigation_group": "Drums and percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.electric-bass",
+    "name": "Electric bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.fretless-bass",
+    "name": "Fretless bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.upright-bass",
+    "name": "Upright bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.synth-bass",
+    "name": "Synth bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.sub-bass",
+    "name": "Sub-bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.fm-bass",
+    "name": "FM bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.acid-bass",
+    "name": "Acid bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.picked-bass",
+    "name": "Picked bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.slap-bass",
+    "name": "Slap bass",
+    "navigation_group": "Bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.acoustic-piano",
+    "name": "Acoustic piano",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.electric-piano",
+    "name": "Electric piano",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.prepared-piano",
+    "name": "Prepared piano",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.organ",
+    "name": "Organ",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.clavinet",
+    "name": "Clavinet",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.harpsichord",
+    "name": "Harpsichord",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.accordion",
+    "name": "Accordion",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.celesta",
+    "name": "Celesta",
+    "navigation_group": "Keyboards",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.lead-synth",
+    "name": "Lead synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.synth-pad",
+    "name": "Synth pad",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.low-pad-layer",
+    "name": "Low pad layer",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.mid-texture-pad",
+    "name": "Mid texture pad",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.high-shimmer-pad",
+    "name": "High shimmer pad",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.arpeggiator",
+    "name": "Arpeggiator",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.pluck-synth",
+    "name": "Pluck synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.drone-synth",
+    "name": "Drone synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.chord-stab-synth",
+    "name": "Chord stab synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.rhythmic-gate-synth",
+    "name": "Rhythmic gate synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.sequence-synth",
+    "name": "Sequence synth",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.midi-triggered-texture",
+    "name": "MIDI-triggered texture",
+    "navigation_group": "Synth roles",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.acoustic-guitar",
+    "name": "Acoustic guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.electric-rhythm-guitar",
+    "name": "Electric rhythm guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.electric-lead-guitar",
+    "name": "Electric lead guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.classical-guitar",
+    "name": "Classical guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.twelve-string-guitar",
+    "name": "Twelve-string guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.baritone-guitar",
+    "name": "Baritone guitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.mandolin",
+    "name": "Mandolin",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.banjo",
+    "name": "Banjo",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.ukulele",
+    "name": "Ukulele",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.harp",
+    "name": "Harp",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.zither",
+    "name": "Zither",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.koto",
+    "name": "Koto",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.biwa",
+    "name": "Biwa",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.sitar",
+    "name": "Sitar",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.oud",
+    "name": "Oud",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.pipa",
+    "name": "Pipa",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.guzheng",
+    "name": "Guzheng",
+    "navigation_group": "Plucked strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.violin",
+    "name": "Violin",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.viola",
+    "name": "Viola",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.cello",
+    "name": "Cello",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.double-bass",
+    "name": "Double bass",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.string-ensemble",
+    "name": "String ensemble",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.divided-violin-section",
+    "name": "Divided violin section",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.divided-viola-section",
+    "name": "Divided viola section",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.divided-cello-section",
+    "name": "Divided cello section",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.erhu",
+    "name": "Erhu",
+    "navigation_group": "Bowed strings",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.flute",
+    "name": "Flute",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.piccolo",
+    "name": "Piccolo",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.alto-flute",
+    "name": "Alto flute",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.oboe",
+    "name": "Oboe",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.english-horn",
+    "name": "English horn",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.clarinet",
+    "name": "Clarinet",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.bass-clarinet",
+    "name": "Bass clarinet",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.bassoon",
+    "name": "Bassoon",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.contrabassoon",
+    "name": "Contrabassoon",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.soprano-saxophone",
+    "name": "Soprano saxophone",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.alto-saxophone",
+    "name": "Alto saxophone",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tenor-saxophone",
+    "name": "Tenor saxophone",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.baritone-saxophone",
+    "name": "Baritone saxophone",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.recorder",
+    "name": "Recorder",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.shakuhachi",
+    "name": "Shakuhachi",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.ryuteki",
+    "name": "Ryuteki",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.hichiriki",
+    "name": "Hichiriki",
+    "navigation_group": "Woodwinds",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.trumpet",
+    "name": "Trumpet",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.flugelhorn",
+    "name": "Flugelhorn",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.french-horn",
+    "name": "French horn",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.trombone",
+    "name": "Trombone",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.bass-trombone",
+    "name": "Bass trombone",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.euphonium",
+    "name": "Euphonium",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tuba",
+    "name": "Tuba",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.muted-trumpet",
+    "name": "Muted trumpet",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.brass-ensemble",
+    "name": "Brass ensemble",
+    "navigation_group": "Brass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.marimba",
+    "name": "Marimba",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.vibraphone",
+    "name": "Vibraphone",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.xylophone",
+    "name": "Xylophone",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.glockenspiel",
+    "name": "Glockenspiel",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tubular-bells",
+    "name": "Tubular bells",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.steelpan",
+    "name": "Steelpan",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.kalimba",
+    "name": "Kalimba",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.handpan",
+    "name": "Handpan",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.timpani",
+    "name": "Timpani",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.tuned-gong",
+    "name": "Tuned gong",
+    "navigation_group": "Tuned percussion",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.lead-vocal-guide",
+    "name": "Lead vocal guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.backing-vocal-guide",
+    "name": "Backing vocal guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.countermelody-vocal-guide",
+    "name": "Countermelody vocal guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.choir-soprano-guide",
+    "name": "Choir soprano guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.choir-alto-guide",
+    "name": "Choir alto guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.choir-tenor-guide",
+    "name": "Choir tenor guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.choir-bass-guide",
+    "name": "Choir bass guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.vocal-chop-trigger-guide",
+    "name": "Vocal-chop trigger guide",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.custom-monophonic-instrument",
+    "name": "Custom monophonic instrument",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  },
+  {
+    "id": "instrument.custom-polyphonic-instrument",
+    "name": "Custom polyphonic instrument",
+    "navigation_group": "Vocal and custom guides",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "ranges_verified": false,
+    "target_mapping_verified": false,
+    "note": "No physical range, tradition authenticity or vendor articulation map is asserted by this catalog."
+  }
+]

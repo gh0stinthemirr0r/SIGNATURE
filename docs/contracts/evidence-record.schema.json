@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:signature:evidence-record:0.1.0",
+  "title": "SIGNATURE evidence-record — design contract",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+    },
+    "claim": {
+      "type": "string"
+    },
+    "classification": {
+      "enum": [
+        "documented",
+        "measured",
+        "inferred"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+      },
+      "minItems": 0
+    },
+    "method": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "rights_status": {
+      "enum": [
+        "original",
+        "licensed",
+        "unknown"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "claim",
+    "classification",
+    "source_ids",
+    "method",
+    "limitations",
+    "rights_status",
+    "review_status"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "rational": {
+      "type": "object",
+      "properties": {
+        "n": {
+          "type": "string",
+          "pattern": "^-?(0|[1-9][0-9]*)$"
+        },
+        "d": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "n",
+        "d"
+      ],
+      "additionalProperties": false
+    },
+    "meter": {
+      "type": "object",
+      "properties": {
+        "numerator": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1,
+          "maxItems": 100000
+        },
+        "unit_semantics": {
+          "enum": [
+            "whole_note_fraction",
+            "explicit_reference"
+          ]
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator",
+        "groups",
+        "unit_semantics"
+      ],
+      "additionalProperties": false
+    },
+    "tempo": {
+      "type": "object",
+      "properties": {
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "bpm": {
+          "type": "string",
+          "pattern": "^[0-9]+(\\.[0-9]+)?$"
+        },
+        "beat_unit_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "quarter_bpm": {
+          "$ref": "#/$defs/rational"
+        },
+        "shape": {
+          "const": "step"
+        }
+      },
+      "required": [
+        "at_q",
+        "bpm",
+        "beat_unit_q",
+        "quarter_bpm",
+        "shape"
+      ],
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "duration_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "midi_note": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "spelling": {
+          "type": "string"
+        },
+        "velocity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 127
+        },
+        "origin": {
+          "enum": [
+            "user_import",
+            "local_generator",
+            "ai_candidate",
+            "authored_fixture"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "at_q",
+        "duration_q",
+        "midi_note",
+        "spelling",
+        "velocity",
+        "origin"
+      ],
+      "additionalProperties": false
+    },
+    "controller": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "controller": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        }
+      },
+      "required": [
+        "id",
+        "at_q",
+        "controller",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "part_ref": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "instrument_profile": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "output_boundary": {
+          "const": "independent_sound_part"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "instrument_profile",
+        "role",
+        "output_boundary"
+      ],
+      "additionalProperties": false
+    },
+    "lock": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "part_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+          },
+          "minItems": 1
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "pitch",
+              "rhythm",
+              "velocity",
+              "articulation",
+              "all_events",
+              "participation"
+            ]
+          },
+          "minItems": 1
+        },
+        "scope": {
+          "type": "object",
+          "properties": {
+            "start_q": {
+              "$ref": "#/$defs/rational"
+            },
+            "end_q": {
+              "$ref": "#/$defs/rational"
+            }
+          },
+          "required": [
+            "start_q",
+            "end_q"
+          ],
+          "additionalProperties": false
+        },
+        "coordinate_policy": {
+          "enum": [
+            "absolute_musical",
+            "structural"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "part_ids",
+        "dimensions",
+        "scope",
+        "coordinate_policy"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

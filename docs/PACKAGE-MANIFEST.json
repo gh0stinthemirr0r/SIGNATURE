@@ -1,0 +1,602 @@
+{
+  "project": "SIGNATURE",
+  "package_version": "0.1.0-design",
+  "design_date": "2026-10-02",
+  "status": "documentation_first_not_a_compiled_plugin",
+  "all_files_under": "SIGNATURE/docs/",
+  "manifest_note": "Hashes cover every delivered file except this manifest itself.",
+  "payload_files_excluding_manifest": 115,
+  "total_files_including_manifest": 116,
+  "markdown_documents": 71,
+  "markdown_words_approximate": 31300,
+  "feature_specs": 24,
+  "phase_plans": 11,
+  "requirements": 50,
+  "implementation_tasks": 54,
+  "architecture_decisions": 8,
+  "json_schemas": 8,
+  "catalogs": {
+    "genre_style_candidates": 306,
+    "instrument_candidates": 132,
+    "theory_candidates": 128,
+    "suggested_initial_style_review_cohort": 24,
+    "all_catalog_entries_are": "unresearched_generation_disabled"
+  },
+  "files": [
+    {
+      "path": "docs/00-PROJECT-OVERVIEW.md",
+      "bytes": 13491,
+      "sha256": "8c2402f48ddd87e0defc44f401445a10af0af02508fa8fd1bf2e34ac30d1178e"
+    },
+    {
+      "path": "docs/01-PRODUCT-REQUIREMENTS.md",
+      "bytes": 9843,
+      "sha256": "388ad580124168e0ba49c2bb11da196b4ecd2d66dda12b4a659266f18bcf6faf"
+    },
+    {
+      "path": "docs/02-SYSTEM-ARCHITECTURE.md",
+      "bytes": 7390,
+      "sha256": "5646943e0ecf2ec7bb35a98b6fb414cc49173ffbc37632007cfa0e40389868f2"
+    },
+    {
+      "path": "docs/03-DOMAIN-MODEL.md",
+      "bytes": 6979,
+      "sha256": "ad7ef3030c761e3bbc9967ba719d930cd7ae1ec9de138d72b32c93ecd1ceb213"
+    },
+    {
+      "path": "docs/04-PHASED-IMPLEMENTATION-PLAN.md",
+      "bytes": 3921,
+      "sha256": "2d108a44772bdbe32d87bb0a3281f6c8a26988ec96b0b89f1525a8c39838aa72"
+    },
+    {
+      "path": "docs/05-REPOSITORY-AND-BUILD-PLAN.md",
+      "bytes": 4615,
+      "sha256": "76b371587514dafcc737d2cddea35eac3c7de113419090a61cb40221c44000f7"
+    },
+    {
+      "path": "docs/06-SECURITY-PRIVACY-AND-RIGHTS.md",
+      "bytes": 5415,
+      "sha256": "22c68d4c18a5d4fc415b827a91f384493e05f7568471c98095dfac4a4a57934a"
+    },
+    {
+      "path": "docs/07-QUALITY-AND-ACCEPTANCE.md",
+      "bytes": 4619,
+      "sha256": "878fbd499fcc793ab0c660f9fcb0699f867db84db37ea5b6a2794381ec54b074"
+    },
+    {
+      "path": "docs/08-RISKS-AND-OPEN-DECISIONS.md",
+      "bytes": 3626,
+      "sha256": "754a7bedd97c8fa79cf06f4613bd9cf3c625ec56d9788da53a2629107594bace"
+    },
+    {
+      "path": "docs/09-DEVELOPER-HANDOFF.md",
+      "bytes": 3206,
+      "sha256": "b210a5ad04042c97b6ad271024247f1176de6bedb712c76135a13983f0fb60ba"
+    },
+    {
+      "path": "docs/10-SOURCES-AND-EVIDENCE.md",
+      "bytes": 10694,
+      "sha256": "7c3d194553cefd67b6bd4b0bcc2560770ce0d41198ca63658576d3f1a0e525e1"
+    },
+    {
+      "path": "docs/11-GLOSSARY.md",
+      "bytes": 2471,
+      "sha256": "83be9237a1da24854f59ccf7de114e8981b1d349c04d0e301aa68004befa90bd"
+    },
+    {
+      "path": "docs/AGENTS.md",
+      "bytes": 1731,
+      "sha256": "33c7a509d81d06f1393332705817b4db53ab0fd4c300289719a399d5b5ee9290"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "bytes": 1432,
+      "sha256": "3fffe0682d4267b82e1e3dcce2d7bc859f13ee445cbe8ccbe4fb0a93847dc589"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 6735,
+      "sha256": "2dc24ea4d656b7567d89a799391045eb253823ab037173a226de78768a595b99"
+    },
+    {
+      "path": "docs/catalogs/README.md",
+      "bytes": 2012,
+      "sha256": "c9b0d88f10c88b41cf0ed132404798bda8e9e59eb358ce0a96b764fafcf2a0aa"
+    },
+    {
+      "path": "docs/catalogs/genre-style-candidates.csv",
+      "bytes": 25849,
+      "sha256": "c2beb4414e8cd07faeacefeb7eb538ed0629cc69af316e5c7de5496df66ff62a"
+    },
+    {
+      "path": "docs/catalogs/genre-style-candidates.json",
+      "bytes": 109011,
+      "sha256": "a0be0fc0602de579b043a8ba05fa0a10c81dc76d34ef6601f6fceaf825385b30"
+    },
+    {
+      "path": "docs/catalogs/instrument-candidates.csv",
+      "bytes": 11404,
+      "sha256": "6e795e36d50ec64c2f8b878d72bbb3ef287a944b92f8d578f80c33aba94ca472"
+    },
+    {
+      "path": "docs/catalogs/instrument-candidates.json",
+      "bytes": 48295,
+      "sha256": "84ff6a9fc7d2c3a061e54e028e4edf2f91314ff5c4f1c0d3762c86e285cae5ef"
+    },
+    {
+      "path": "docs/catalogs/theory-capability-candidates.csv",
+      "bytes": 18907,
+      "sha256": "5ed41f38d077003cdc072f7e5346047770935f4b66189c9f5544c5e86033135a"
+    },
+    {
+      "path": "docs/catalogs/theory-capability-candidates.json",
+      "bytes": 43803,
+      "sha256": "847c27e047d40f39659eabb56823df5038e699478df350ea3a04582ce1ce022f"
+    },
+    {
+      "path": "docs/contracts/COMMANDS-AND-EVENTS.md",
+      "bytes": 3369,
+      "sha256": "ce4d0c4bfc860a79392f255615d77b90f032941b3357fbcad17ead101a4520b1"
+    },
+    {
+      "path": "docs/contracts/README.md",
+      "bytes": 2932,
+      "sha256": "84d5cbef72e1772b4f585fdd6076f9685d65cb882dfaf307217866e1ae85f00b"
+    },
+    {
+      "path": "docs/contracts/capability-manifest.schema.json",
+      "bytes": 8543,
+      "sha256": "69398049af177fbcd5159ba569e1fcedbdacc48e84364bcff155842ed2726a9f"
+    },
+    {
+      "path": "docs/contracts/composition-plan.schema.json",
+      "bytes": 8002,
+      "sha256": "0e854f2683f075db216d13cd7ba94f86668933a1bfa2965df8897e1f1e37819f"
+    },
+    {
+      "path": "docs/contracts/error-codes.json",
+      "bytes": 3291,
+      "sha256": "ac8a3c711361e65faa8963e0689cb2590fb8ff194d24658f24d7de945f8f6fd4"
+    },
+    {
+      "path": "docs/contracts/evidence-record.schema.json",
+      "bytes": 6635,
+      "sha256": "cf88a0072ce4b7a37cb657cee2218922dc3e50c23e4fc07c740ce98a3db52601"
+    },
+    {
+      "path": "docs/contracts/export-manifest.schema.json",
+      "bytes": 8035,
+      "sha256": "73b860bfc4cd9bc206e857ca42fb8ab5ee4ebc7615e27a0abda434d0664623cb"
+    },
+    {
+      "path": "docs/contracts/instrument-profile.schema.json",
+      "bytes": 7742,
+      "sha256": "6398d296c1de336c4f299dd32460eaf198f28e9f3479b47494032b821e593dd6"
+    },
+    {
+      "path": "docs/contracts/prompt-grammar.ebnf",
+      "bytes": 1321,
+      "sha256": "0be30d0ce3f7b74926abedac7995777ace5bfe279c75c534eb896e19e4d2b6f8"
+    },
+    {
+      "path": "docs/contracts/revision-patch.schema.json",
+      "bytes": 7889,
+      "sha256": "e62bbf80df78942a9e2329152ac9a55be3811731dab19cd70e0e6d9c0b4b8089"
+    },
+    {
+      "path": "docs/contracts/score.schema.json",
+      "bytes": 7898,
+      "sha256": "c43ad54531b3657c496027516968c0d16604c0979be607588413bd1495f7b181"
+    },
+    {
+      "path": "docs/contracts/song-request.schema.json",
+      "bytes": 7375,
+      "sha256": "a16cbfb10dc3b009302419e7be75e0f6d95e2bd23434370b7432ee67ad44fef3"
+    },
+    {
+      "path": "docs/decisions/ADR-001.md",
+      "bytes": 816,
+      "sha256": "e4323d25e5b7254d4c90f36d28eddaa4f35f3c8a8b5d9b3c3f12333d887202a1"
+    },
+    {
+      "path": "docs/decisions/ADR-002.md",
+      "bytes": 764,
+      "sha256": "eb8360a18c4df13bfb52749813c74855e455f339a762451304fbd3613dbf8b72"
+    },
+    {
+      "path": "docs/decisions/ADR-003.md",
+      "bytes": 817,
+      "sha256": "711f9b22581197667b4287a327a3f40ed400b94f74b45c898126cfaf77de836d"
+    },
+    {
+      "path": "docs/decisions/ADR-004.md",
+      "bytes": 743,
+      "sha256": "0d54dcd0ae54737eb908f896194d4908938bb6c858822019cb480c8d09ea511c"
+    },
+    {
+      "path": "docs/decisions/ADR-005.md",
+      "bytes": 827,
+      "sha256": "a15df17dd6ffaccdb7ddc9bf5b35ea53da37f0187a70d93474ab5879c8b90398"
+    },
+    {
+      "path": "docs/decisions/ADR-006.md",
+      "bytes": 767,
+      "sha256": "cd60170723f3d8eb76aac5ce79db36d2e2e63cfb87f5779803d28deb01a6bacc"
+    },
+    {
+      "path": "docs/decisions/ADR-007.md",
+      "bytes": 767,
+      "sha256": "de88fa1b79780bd96e0c9a85534838e443cdc56f58862aa5fef06b4ed1a7519e"
+    },
+    {
+      "path": "docs/decisions/ADR-008.md",
+      "bytes": 767,
+      "sha256": "850be41585adae4f8ba6f96de77e6183b8f82507c282254c6637aef59ad07ea9"
+    },
+    {
+      "path": "docs/examples/01-FULL-SONG-PROMPTS.md",
+      "bytes": 3106,
+      "sha256": "148cd6d060f99f94fd775def406adc209ff550d43d7a1b25b11bf0b70ecf4c9a"
+    },
+    {
+      "path": "docs/examples/02-ACOUSTIC-ENSEMBLE.md",
+      "bytes": 1246,
+      "sha256": "a41bcca41b3cfc7707098b5daee0da268bd7ac6f8615386d4dd7ac7bd105f343"
+    },
+    {
+      "path": "docs/examples/03-ADVANCED-RHYTHM.md",
+      "bytes": 1094,
+      "sha256": "66b40a837b1179be6ba3ac093504411a4eb3da38195153cc5706cc185ec816bb"
+    },
+    {
+      "path": "docs/examples/04-PRESERVE-IMPORTED-MELODY.md",
+      "bytes": 1077,
+      "sha256": "49d867c93c748fb954468de0b05cf388fff89011b6a493104011f2a91a3a458d"
+    },
+    {
+      "path": "docs/examples/05-CREATIVE-REVISION.md",
+      "bytes": 946,
+      "sha256": "ef7cf9593a7351ad7441f2c05c559a8d6eb107b6b8a872fe8468bd2dd1232b16"
+    },
+    {
+      "path": "docs/examples/06-WORKSHOP-REQUESTS.md",
+      "bytes": 1086,
+      "sha256": "f8b4f36d19279f7d3030b731c764b6f850270e64212a2a19316533a54f77ccf0"
+    },
+    {
+      "path": "docs/examples/capability-manifest.json",
+      "bytes": 540,
+      "sha256": "2e84f739e1860ea3006a8ca7f917fc1982db9863ab886afc1198eaba9fe4b8c6"
+    },
+    {
+      "path": "docs/examples/capability-pack/examples.json",
+      "bytes": 335,
+      "sha256": "a12fa76e5f8d58e0a8c863271a7b458597bf6b245cbc4009876be727ab142c48"
+    },
+    {
+      "path": "docs/examples/capability-pack/manifest.json",
+      "bytes": 540,
+      "sha256": "2e84f739e1860ea3006a8ca7f917fc1982db9863ab886afc1198eaba9fe4b8c6"
+    },
+    {
+      "path": "docs/examples/capability-pack/research.md",
+      "bytes": 303,
+      "sha256": "97c532b39836019ed7c70f062c421e64793a94e5bad7fc3d6b39fb7d6ffc61c9"
+    },
+    {
+      "path": "docs/examples/evidence-record.json",
+      "bytes": 424,
+      "sha256": "8a72b14fba459dedffcc47a15b1ae8d1b2339958eeaf744fd4cd1a4efbf00c7e"
+    },
+    {
+      "path": "docs/examples/export-fixture/README.md",
+      "bytes": 2130,
+      "sha256": "b459a254c888430848c0e024e26cf8fb21257a0f6fed482c476df4597e87547d"
+    },
+    {
+      "path": "docs/examples/export-fixture/export-manifest.json",
+      "bytes": 1486,
+      "sha256": "b0faa951c460531e64af7a39db5d7a3fd249914429e8720d7eaf407517a46bf0"
+    },
+    {
+      "path": "docs/examples/export-fixture/midi/01 - Kick.mid",
+      "bytes": 185,
+      "sha256": "be180c1448b992d5f703f066458c17d28a3ad90d4cafc03473c148a29e67a2a8"
+    },
+    {
+      "path": "docs/examples/export-fixture/midi/02 - Synth Bass.mid",
+      "bytes": 146,
+      "sha256": "64b277a5f1bdef6e886755d89f3444f2403ff6e32df4bdf9981a6737cef165fc"
+    },
+    {
+      "path": "docs/examples/export-fixture/midi/03 - Pad.mid",
+      "bytes": 132,
+      "sha256": "e81c57777a7ab217999fbaf03c8185f5bde33c72a1d332ca2415b5ce57fe5a34"
+    },
+    {
+      "path": "docs/examples/export-fixture/score.json",
+      "bytes": 7770,
+      "sha256": "3d5e8f6e90a3cbe0710efc18664a9f4c52a7a77554e9a91a10aab0224cb77e29"
+    },
+    {
+      "path": "docs/examples/full-song/plan.json",
+      "bytes": 21803,
+      "sha256": "0bf172020e83f25d538f80fd35f6f579641a92dba132ec08c0493f0d4cf227dc"
+    },
+    {
+      "path": "docs/examples/full-song/request.json",
+      "bytes": 2268,
+      "sha256": "922a0c4bb41b821d291d406515f4a253b941a2433e4f8a56c50370d7deab61a8"
+    },
+    {
+      "path": "docs/examples/instrument-profile.json",
+      "bytes": 500,
+      "sha256": "ca0c198b8856edbe8db3cbbaf239d19b21802f520b4aebbd5f08e15d410b07d8"
+    },
+    {
+      "path": "docs/examples/revision-patch.json",
+      "bytes": 984,
+      "sha256": "e99ed8347b255227bd082e08b166384d22348b897a97ab74904c293c0a5c6b56"
+    },
+    {
+      "path": "docs/features/F01-prompt-language.md",
+      "bytes": 4663,
+      "sha256": "e2649ddc4b961ae74cdea2f1f5bd2f6da5e6bca06c4829592691330a2620983d"
+    },
+    {
+      "path": "docs/features/F02-meter-tempo.md",
+      "bytes": 4296,
+      "sha256": "6334c675f276a20099b4f9dbfc8742475e2f098bcefb42ba03c38f752c4aba39"
+    },
+    {
+      "path": "docs/features/F03-harmony.md",
+      "bytes": 3987,
+      "sha256": "99375ba0dc7ccdc65286658ab80d81a32138bc0be01b0c7f80b5a2b85072d273"
+    },
+    {
+      "path": "docs/features/F04-rhythm.md",
+      "bytes": 3697,
+      "sha256": "9d51b2a82dd0c46af43e84c8d080b98a3376b3aeebcbb765bb8cecd13e0e7fdc"
+    },
+    {
+      "path": "docs/features/F05-ensemble.md",
+      "bytes": 3766,
+      "sha256": "dd2215bf1f2beaa725d8fd02d27361de0094b0c468311f71eb880fbd3db7cb90"
+    },
+    {
+      "path": "docs/features/F06-song-arrangement.md",
+      "bytes": 3733,
+      "sha256": "0c35174e8338c08293bf09b7b976b76e24504943a024f3765c212b167a00d809"
+    },
+    {
+      "path": "docs/features/F07-motifs.md",
+      "bytes": 3444,
+      "sha256": "a83799bd4983dc806e493d8707c3fa2d4cfdd06657f9d1df51f66c8cc3556c7f"
+    },
+    {
+      "path": "docs/features/F08-creative-revision.md",
+      "bytes": 3825,
+      "sha256": "80ef5b348a8561f1f3da1a44453094d1989a5e6a1ac1d7ed9f99250953399e4c"
+    },
+    {
+      "path": "docs/features/F09-randomization.md",
+      "bytes": 3447,
+      "sha256": "9f8a4ffdc41ee2c1119d2409d72c79f6ac3079b776ce6e2889ef8db3fc0bbf74"
+    },
+    {
+      "path": "docs/features/F10-genre-library.md",
+      "bytes": 3513,
+      "sha256": "c0257e089b04d8edffcce1ba88021982051f0e9efaffe2650b3d10bcbd55fc05"
+    },
+    {
+      "path": "docs/features/F11-theory-library.md",
+      "bytes": 3239,
+      "sha256": "3b4afb738bf76f7af6067aafebe37e7646d26799812e225266a73099ceae10e1"
+    },
+    {
+      "path": "docs/features/F12-artist-influence.md",
+      "bytes": 3248,
+      "sha256": "5c38c6bd90186c307903e2f8f4d915b435a20a6ff53fdd9050e16645f52e2c72"
+    },
+    {
+      "path": "docs/features/F13-workshop-authoring.md",
+      "bytes": 4105,
+      "sha256": "4e2d5d78371b92e9c024c55675309e4638804d522018a529780bd359e6726c0b"
+    },
+    {
+      "path": "docs/features/F14-workshop-engine.md",
+      "bytes": 3852,
+      "sha256": "3840d9deb644b58e067f290fb8deb25a94d71b820f5b5e0fa4724d9bafba0873"
+    },
+    {
+      "path": "docs/features/F15-midi-import.md",
+      "bytes": 3338,
+      "sha256": "9d05e03a2f41ce08a972ed45d627fcef44462c8dfbc0697575b71b529cccd5ce"
+    },
+    {
+      "path": "docs/features/F16-midi-export.md",
+      "bytes": 4996,
+      "sha256": "ba5cff01ab57a3e1c2f1af1fa3f5db29e7f050eef4a13d541e54f41f306a5d80"
+    },
+    {
+      "path": "docs/features/F17-playback.md",
+      "bytes": 3584,
+      "sha256": "b12e936691b9519d9d4b702b22aaac29fd0cd99522193c34e7d48527dbe86f81"
+    },
+    {
+      "path": "docs/features/F18-workspace.md",
+      "bytes": 3567,
+      "sha256": "0a3117b68fbe4485e37bde1fbded14a3dd003ba105184dc9945ea9aa0b54498f"
+    },
+    {
+      "path": "docs/features/F19-visualization.md",
+      "bytes": 3541,
+      "sha256": "48f3b8d9fd6d011f974932943747a294afbe9858226b9cf85eb4590fb00716e6"
+    },
+    {
+      "path": "docs/features/F20-ai-provider.md",
+      "bytes": 3965,
+      "sha256": "4ce0b87f1db6cc18ec5aa63e345bc6a3683644fefa8f2c1c2fba4e86c8a9259c"
+    },
+    {
+      "path": "docs/features/F21-persistence.md",
+      "bytes": 3370,
+      "sha256": "f604018b4269c6870e5f506b9dccb16e3c05a8b6795c06dba1fab8886f2449bf"
+    },
+    {
+      "path": "docs/features/F22-expression.md",
+      "bytes": 3460,
+      "sha256": "3efa8decd3f80504f393d8c56e35eb2d19f610c30bce0d2b77f675d04bb1245b"
+    },
+    {
+      "path": "docs/features/F23-accessibility-performance.md",
+      "bytes": 3344,
+      "sha256": "274f8e16b93d836fbfd919650dd1aa7ae271f61d017d0c5338f1e8dd494e0ede"
+    },
+    {
+      "path": "docs/features/F24-diagnostics.md",
+      "bytes": 3099,
+      "sha256": "c55a5138e3f5e4bdeafecd2f2f87e6cfa8655af605c9d779cbc7f4fd99b3fe95"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 539475,
+      "sha256": "6ac3683e6c3937f2161a5fee8c6ccd59409261f636f0eac8bf18ba4e69b18351"
+    },
+    {
+      "path": "docs/phases/P00-feasibility.md",
+      "bytes": 2779,
+      "sha256": "57550464f56df953f3b00a4719bb9df3961ce4a398c1dae7bb337c07c8ed5706"
+    },
+    {
+      "path": "docs/phases/P01-kernel-export.md",
+      "bytes": 2561,
+      "sha256": "a685bb388cbf8476a7cadb890831c54ea1f507f1a3809af954a89fffe91d0048"
+    },
+    {
+      "path": "docs/phases/P02-prompt-workspace.md",
+      "bytes": 2588,
+      "sha256": "ea676a337af407fb74e708e983fcb23d5fadacbce6405f8b190106465db9479d"
+    },
+    {
+      "path": "docs/phases/P03-arrangement.md",
+      "bytes": 2539,
+      "sha256": "0752b5a137f5fee700ee099fd4649a50769f6debe0d8ddd2e8aab682ac2fa653"
+    },
+    {
+      "path": "docs/phases/P04-creative-ai.md",
+      "bytes": 2527,
+      "sha256": "0e08ad88ab31ea7e5765a4faa791ff82c0a26befab61c4e7139bbbd97ad8ae1f"
+    },
+    {
+      "path": "docs/phases/P05-libraries.md",
+      "bytes": 2615,
+      "sha256": "0ab7dcb3f2d0e3eb2ca9011b4ededc4280bd805397da48c4a848f4eb1d4a0ec6"
+    },
+    {
+      "path": "docs/phases/P06-workshop-packs.md",
+      "bytes": 2512,
+      "sha256": "8fdd794bb474c157a6cdae90a891ab56f3d6cc5d18d47e6401ad9be20910c81c"
+    },
+    {
+      "path": "docs/phases/P07-immersive-ui.md",
+      "bytes": 2393,
+      "sha256": "62a62788195b887197293fc721cd18984314d81d1561d9239862e0410a014df2"
+    },
+    {
+      "path": "docs/phases/P08-engine-evolution.md",
+      "bytes": 2478,
+      "sha256": "8a93d64c3a924130368eddd6e2ad2a5968e44d7ccb6edcd17e1f5a3247b90ac3"
+    },
+    {
+      "path": "docs/phases/P09-release.md",
+      "bytes": 2558,
+      "sha256": "8bd9615288e0ca889adbdb97b33d2d5e08c1663ae907de6673ec9ceeb04c9391"
+    },
+    {
+      "path": "docs/phases/P10-expansion.md",
+      "bytes": 2066,
+      "sha256": "586ac647b2097b99284e5b98f9d6af6fe2fd0151cff11399b076b56455400487"
+    },
+    {
+      "path": "docs/planning/catalog-counts.json",
+      "bytes": 208,
+      "sha256": "914d80304ffbfec55c944b5ba758f35f77486fdcd293a557f167e4fc8dc023c5"
+    },
+    {
+      "path": "docs/planning/compatibility-matrix.csv",
+      "bytes": 1628,
+      "sha256": "b65d1a83cc8f9c7eef0eceac7313a2b485f53689af9aa3fd4b518c9fd9a82575"
+    },
+    {
+      "path": "docs/planning/document-index.json",
+      "bytes": 12240,
+      "sha256": "40591e788f8bbd12c427573d1df6a6a38660422d1bb038430b0490debe7937ce"
+    },
+    {
+      "path": "docs/planning/implementation-backlog.csv",
+      "bytes": 11841,
+      "sha256": "0a49751c2bafcd63e311a5a275854cab345e506ecbbbf5cdd39a9344c47e9f71"
+    },
+    {
+      "path": "docs/planning/phase-index.json",
+      "bytes": 3006,
+      "sha256": "ca8730a909c677aa90e4abb8c379640a361afde30c07afa7c2c2d06588b449ce"
+    },
+    {
+      "path": "docs/planning/requirements-traceability.csv",
+      "bytes": 5758,
+      "sha256": "0ec43070e250bba7b6142c7ec1e6116bb33c7d13888e6ae4c8b85f049ee76469"
+    },
+    {
+      "path": "docs/qa/README.md",
+      "bytes": 1403,
+      "sha256": "c86d716f64964c3474b633d6564aef03f944f2865899dba0ff2635bf12e52024"
+    },
+    {
+      "path": "docs/qa/acceptance-cases.json",
+      "bytes": 7384,
+      "sha256": "74e4bcf469902b89bc98b4ea11e26bb7eebe4f947d5a09291726a6495f7cd327"
+    },
+    {
+      "path": "docs/qa/documentation-portal-desktop.png",
+      "bytes": 219059,
+      "sha256": "161890eb0ac468d0555b602fb468db503d7bf57ed52349184cc89e20182c8ca8"
+    },
+    {
+      "path": "docs/qa/documentation-portal-mobile.png",
+      "bytes": 78689,
+      "sha256": "f0966b55064d0868d3ce3f505ae59c4cbe58712a39aceb821b088b69c5d24041"
+    },
+    {
+      "path": "docs/qa/documentation-validation.json",
+      "bytes": 1908,
+      "sha256": "a8e8b2a25011b6fc81a6afd3f4dc69e94e1c26ff6494e50a24903bb8a849a1eb"
+    },
+    {
+      "path": "docs/qa/portal-validation.json",
+      "bytes": 1047,
+      "sha256": "fe87b1d5af2ebe4512fd794a746d02de964d6814915610980eb81a65f98e93c1"
+    },
+    {
+      "path": "docs/reference/sources.json",
+      "bytes": 9734,
+      "sha256": "20e60bd8e6114e683eb22a5a0f428086e039d10901f9d0560a35c52f35671155"
+    },
+    {
+      "path": "docs/tools/README.md",
+      "bytes": 1463,
+      "sha256": "92a80faae5a24a5e399d838d0301ab6cd9d42580931027d279031ca56b911264"
+    },
+    {
+      "path": "docs/tools/requirements.txt",
+      "bytes": 144,
+      "sha256": "d3455b9656d0a57799e9a9fcf86fdcc4e8598e2d15a82c0dba405b230033c091"
+    },
+    {
+      "path": "docs/tools/validate_docs.py",
+      "bytes": 17371,
+      "sha256": "2d850b51a4f7db43873a15226a7d0939f5a12ace468b2106ddcaff4c940f392e"
+    }
+  ]
+}

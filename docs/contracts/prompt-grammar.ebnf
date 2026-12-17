@@ -1,0 +1,20 @@
+(* SIGNATURE canonical prompt subset, design v0.1.0.
+   This grammar is not Suno syntax and is not an implemented parser.
+   Prose outside exact directives is retained for AI/structured interpretation. *)
+structure       = { directive | prose_line } ;
+directive       = global | section | tempo | meter | meter_sequence | lock ;
+global          = "[Global]" ;
+section         = "[Section:", name, "; bars=", positive_integer, "]" ;
+tempo           = "[Tempo:", positive_decimal, "BPM; beat=", beat, "]" ;
+beat            = "quarter" | "eighth" | "half" | "dotted-quarter" ;
+meter           = "[Meter:", signature, "; groups=", grouping, "]" ;
+meter_sequence  = "[Meter sequence:", signature, { ",", signature },
+                  "; repeat=", positive_integer, "]" ;
+signature       = positive_integer, "/", positive_integer ;
+grouping        = positive_integer, { "+", positive_integer } ;
+lock            = "[Lock:", name, ";", dimension, { ",", dimension }, "]" ;
+dimension       = "pitch" | "rhythm" | "velocity" | "articulation" | "all_events" ;
+name            = nonempty_safe_text ;
+(* Whitespace is permitted around punctuation. Sum/group, scope, size and
+   nonstandard beat-unit semantics are checked after syntax recognition.
+   Lexical productions for text, integer and decimal must preserve source spans. *)

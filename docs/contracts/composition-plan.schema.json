@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:signature:composition-plan:0.1.0",
+  "title": "SIGNATURE composition-plan — design contract",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "title": {
+      "type": "string"
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/part_ref"
+      },
+      "minItems": 1,
+      "maxItems": 128
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "start_q": {
+            "$ref": "#/$defs/rational"
+          },
+          "measures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "index": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "start_q": {
+                  "$ref": "#/$defs/rational"
+                },
+                "meter": {
+                  "$ref": "#/$defs/meter"
+                }
+              },
+              "required": [
+                "index",
+                "start_q",
+                "meter"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 10000
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "start_q",
+          "measures"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "tempo_events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tempo"
+      },
+      "minItems": 1
+    },
+    "duration_q": {
+      "$ref": "#/$defs/rational"
+    },
+    "tonal_plan": {
+      "type": "string"
+    },
+    "locks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lock"
+      },
+      "minItems": 0
+    },
+    "export_mode": {
+      "const": "individual_only"
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "revision",
+    "title",
+    "parts",
+    "sections",
+    "tempo_events",
+    "duration_q",
+    "tonal_plan",
+    "locks",
+    "export_mode"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "rational": {
+      "type": "object",
+      "properties": {
+        "n": {
+          "type": "string",
+          "pattern": "^-?(0|[1-9][0-9]*)$"
+        },
+        "d": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "n",
+        "d"
+      ],
+      "additionalProperties": false
+    },
+    "meter": {
+      "type": "object",
+      "properties": {
+        "numerator": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1,
+          "maxItems": 100000
+        },
+        "unit_semantics": {
+          "enum": [
+            "whole_note_fraction",
+            "explicit_reference"
+          ]
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator",
+        "groups",
+        "unit_semantics"
+      ],
+      "additionalProperties": false
+    },
+    "tempo": {
+      "type": "object",
+      "properties": {
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "bpm": {
+          "type": "string",
+          "pattern": "^[0-9]+(\\.[0-9]+)?$"
+        },
+        "beat_unit_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "quarter_bpm": {
+          "$ref": "#/$defs/rational"
+        },
+        "shape": {
+          "const": "step"
+        }
+      },
+      "required": [
+        "at_q",
+        "bpm",
+        "beat_unit_q",
+        "quarter_bpm",
+        "shape"
+      ],
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "duration_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "midi_note": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "spelling": {
+          "type": "string"
+        },
+        "velocity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 127
+        },
+        "origin": {
+          "enum": [
+            "user_import",
+            "local_generator",
+            "ai_candidate",
+            "authored_fixture"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "at_q",
+        "duration_q",
+        "midi_note",
+        "spelling",
+        "velocity",
+        "origin"
+      ],
+      "additionalProperties": false
+    },
+    "controller": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "at_q": {
+          "$ref": "#/$defs/rational"
+        },
+        "controller": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        }
+      },
+      "required": [
+        "id",
+        "at_q",
+        "controller",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "part_ref": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "instrument_profile": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "output_boundary": {
+          "const": "independent_sound_part"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "instrument_profile",
+        "role",
+        "output_boundary"
+      ],
+      "additionalProperties": false
+    },
+    "lock": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+        },
+        "part_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,127}$"
+          },
+          "minItems": 1
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "pitch",
+              "rhythm",
+              "velocity",
+              "articulation",
+              "all_events",
+              "participation"
+            ]
+          },
+          "minItems": 1
+        },
+        "scope": {
+          "type": "object",
+          "properties": {
+            "start_q": {
+              "$ref": "#/$defs/rational"
+            },
+            "end_q": {
+              "$ref": "#/$defs/rational"
+            }
+          },
+          "required": [
+            "start_q",
+            "end_q"
+          ],
+          "additionalProperties": false
+        },
+        "coordinate_policy": {
+          "enum": [
+            "absolute_musical",
+            "structural"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "part_ids",
+        "dimensions",
+        "scope",
+        "coordinate_policy"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

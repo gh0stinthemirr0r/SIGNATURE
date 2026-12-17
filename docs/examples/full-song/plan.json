@@ -1,0 +1,1050 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "project.fullsong.reference",
+  "revision": 0,
+  "title": "SIGNATURE Reference Form",
+  "parts": [
+    {
+      "id": "kick",
+      "name": "Kick",
+      "instrument_profile": "percussion.kick",
+      "role": "pulse",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "snare",
+      "name": "Snare",
+      "instrument_profile": "percussion.snare",
+      "role": "backbone",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "hats",
+      "name": "Closed Hi-Hat",
+      "instrument_profile": "percussion.closed_hat",
+      "role": "subdivision",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "percussion",
+      "name": "Percussion",
+      "instrument_profile": "percussion.generic",
+      "role": "ornament",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "sub",
+      "name": "Sub Bass",
+      "instrument_profile": "synth.sub",
+      "role": "foundation",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "bass",
+      "name": "Melodic Synth Bass",
+      "instrument_profile": "synth.bass",
+      "role": "moving_bass",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "pad",
+      "name": "Synth Pad",
+      "instrument_profile": "synth.pad",
+      "role": "harmony",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "arp",
+      "name": "Arpeggiator",
+      "instrument_profile": "synth.pluck",
+      "role": "pattern",
+      "output_boundary": "independent_sound_part"
+    },
+    {
+      "id": "lead",
+      "name": "Lead Synth",
+      "instrument_profile": "synth.lead",
+      "role": "hook",
+      "output_boundary": "independent_sound_part"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "start_q": {
+        "n": "0",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 1,
+          "start_q": {
+            "n": "0",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 2,
+          "start_q": {
+            "n": "7",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 3,
+          "start_q": {
+            "n": "7",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 4,
+          "start_q": {
+            "n": "21",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verse1",
+      "name": "Verse 1",
+      "start_q": {
+        "n": "14",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 5,
+          "start_q": {
+            "n": "14",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 6,
+          "start_q": {
+            "n": "35",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 7,
+          "start_q": {
+            "n": "81",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 8,
+          "start_q": {
+            "n": "95",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 9,
+          "start_q": {
+            "n": "53",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 10,
+          "start_q": {
+            "n": "30",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 11,
+          "start_q": {
+            "n": "131",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 12,
+          "start_q": {
+            "n": "145",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chorus1",
+      "name": "Chorus 1",
+      "start_q": {
+        "n": "39",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 13,
+          "start_q": {
+            "n": "39",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 14,
+          "start_q": {
+            "n": "43",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 15,
+          "start_q": {
+            "n": "47",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 16,
+          "start_q": {
+            "n": "51",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 17,
+          "start_q": {
+            "n": "55",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 18,
+          "start_q": {
+            "n": "59",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 19,
+          "start_q": {
+            "n": "63",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 20,
+          "start_q": {
+            "n": "67",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verse2",
+      "name": "Verse 2",
+      "start_q": {
+        "n": "71",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 21,
+          "start_q": {
+            "n": "71",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 22,
+          "start_q": {
+            "n": "149",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 23,
+          "start_q": {
+            "n": "309",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 24,
+          "start_q": {
+            "n": "323",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 25,
+          "start_q": {
+            "n": "167",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 26,
+          "start_q": {
+            "n": "87",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 27,
+          "start_q": {
+            "n": "359",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 28,
+          "start_q": {
+            "n": "373",
+            "d": "4"
+          },
+          "meter": {
+            "numerator": 11,
+            "denominator": 16,
+            "groups": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chorus2",
+      "name": "Chorus 2",
+      "start_q": {
+        "n": "96",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 29,
+          "start_q": {
+            "n": "96",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 30,
+          "start_q": {
+            "n": "100",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 31,
+          "start_q": {
+            "n": "104",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 32,
+          "start_q": {
+            "n": "108",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 33,
+          "start_q": {
+            "n": "112",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 34,
+          "start_q": {
+            "n": "116",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 35,
+          "start_q": {
+            "n": "120",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 36,
+          "start_q": {
+            "n": "124",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "start_q": {
+        "n": "128",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 37,
+          "start_q": {
+            "n": "128",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 5,
+            "denominator": 4,
+            "groups": [
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 38,
+          "start_q": {
+            "n": "133",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 5,
+            "denominator": 4,
+            "groups": [
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 39,
+          "start_q": {
+            "n": "138",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 5,
+            "denominator": 4,
+            "groups": [
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 40,
+          "start_q": {
+            "n": "143",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 5,
+            "denominator": 4,
+            "groups": [
+              3,
+              2
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finalchorus",
+      "name": "Final Chorus",
+      "start_q": {
+        "n": "148",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 41,
+          "start_q": {
+            "n": "148",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 42,
+          "start_q": {
+            "n": "152",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 43,
+          "start_q": {
+            "n": "156",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 44,
+          "start_q": {
+            "n": "160",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 45,
+          "start_q": {
+            "n": "164",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 46,
+          "start_q": {
+            "n": "168",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 47,
+          "start_q": {
+            "n": "172",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 48,
+          "start_q": {
+            "n": "176",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 4,
+            "denominator": 4,
+            "groups": [
+              4
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "start_q": {
+        "n": "180",
+        "d": "1"
+      },
+      "measures": [
+        {
+          "index": 49,
+          "start_q": {
+            "n": "180",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 50,
+          "start_q": {
+            "n": "367",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 51,
+          "start_q": {
+            "n": "187",
+            "d": "1"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        },
+        {
+          "index": 52,
+          "start_q": {
+            "n": "381",
+            "d": "2"
+          },
+          "meter": {
+            "numerator": 7,
+            "denominator": 8,
+            "groups": [
+              2,
+              2,
+              3
+            ],
+            "unit_semantics": "whole_note_fraction"
+          }
+        }
+      ]
+    }
+  ],
+  "tempo_events": [
+    {
+      "at_q": {
+        "n": "0",
+        "d": "1"
+      },
+      "bpm": "112",
+      "beat_unit_q": {
+        "n": "1",
+        "d": "1"
+      },
+      "quarter_bpm": {
+        "n": "112",
+        "d": "1"
+      },
+      "shape": "step"
+    },
+    {
+      "at_q": {
+        "n": "128",
+        "d": "1"
+      },
+      "bpm": "96",
+      "beat_unit_q": {
+        "n": "1",
+        "d": "1"
+      },
+      "quarter_bpm": {
+        "n": "96",
+        "d": "1"
+      },
+      "shape": "step"
+    },
+    {
+      "at_q": {
+        "n": "148",
+        "d": "1"
+      },
+      "bpm": "112",
+      "beat_unit_q": {
+        "n": "1",
+        "d": "1"
+      },
+      "quarter_bpm": {
+        "n": "112",
+        "d": "1"
+      },
+      "shape": "step"
+    }
+  ],
+  "duration_q": {
+    "n": "194",
+    "d": "1"
+  },
+  "tonal_plan": "D Dorian; explicit harmonies to be generated within approved constraints.",
+  "locks": [],
+  "export_mode": "individual_only"
+}

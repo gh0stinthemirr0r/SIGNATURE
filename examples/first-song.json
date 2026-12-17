@@ -1,0 +1,8 @@
+{
+  "structure": "[Global]\n[Tempo: 112 BPM; beat=quarter]\n[Meter: 7/8; groups=2+2+3]\n[Section: Intro; bars=4]\n[Section: Verse; bars=8]\n[Section: Chorus; bars=8]\n[Section: Bridge; bars=8]\n[Meter sequence: 7/8, 11/16; repeat=4]\n[Section: Final Chorus; bars=8]",
+  "style": "",
+  "include": "Kick, Clap, Hats, Sub Bass, Analog Pad, Synth Pluck, Arp, Mono Lead",
+  "key": "D dorian",
+  "exclude": "",
+  "seed": "73019"
+}

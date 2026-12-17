@@ -1,0 +1,202 @@
+[
+  {
+    "id": "S01",
+    "title": "JUCE WebBrowserComponent options",
+    "url": "https://docs.juce.com/master/classjuce_1_1WebBrowserComponent_1_1Options.html",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Bundled-resource delivery, WebView2 selection, and native integration are documented. Use only trusted local UI content with privileged integration.",
+    "limitation": "UI boundary; not a tested SIGNATURE implementation."
+  },
+  {
+    "id": "S02",
+    "title": "JUCE WebView user-interface overview",
+    "url": "https://juce.com/blog/juce-8-feature-overview-webview-uis/",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "JUCE describes web interfaces and communication with native plugin code.",
+    "limitation": "Version pinning and host validation remain Phase 00 work."
+  },
+  {
+    "id": "S03",
+    "title": "VST3 ProcessContext",
+    "url": "https://steinbergmedia.github.io/vst3_doc/vstinterfaces/structSteinberg_1_1Vst_1_1ProcessContext.html",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Host musical position, tempo, and time-signature fields are conditional context information.",
+    "limitation": "Reading these values does not provide control of the host tempo or Playlist."
+  },
+  {
+    "id": "S04",
+    "title": "FL Studio MIDI import",
+    "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_midiimport.htm",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "FL imports .mid files; Realign events removes leading space. Time-signature import and separate controller-event import options are documented.",
+    "limitation": "Actual Piano Roll, Channel Rack and File-menu workflows must be tested independently."
+  },
+  {
+    "id": "S05",
+    "title": "FL Studio Piano Roll",
+    "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "FL exposes note editing, timing grids and native note behaviors; native slide behavior is not a universal VST/MIDI articulation.",
+    "limitation": "SIGNATURE must not promise exact transfer of FL-specific note flags."
+  },
+  {
+    "id": "S06",
+    "title": "FL Studio plugin wrapper",
+    "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/wrapper.htm",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "The wrapper documents MIDI-port routing controls.",
+    "limitation": "No assumption of unrestricted creation or control of other instrument plugins."
+  },
+  {
+    "id": "S07",
+    "title": "Mido Standard MIDI Files documentation",
+    "url": "https://mido.readthedocs.io/en/stable/files/midi.html",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Type 0 is a single-track file; events use delta ticks and ticks per beat.",
+    "limitation": "Mido is an independent test reader, not the production C++ engine."
+  },
+  {
+    "id": "S08",
+    "title": "Mido meta-message definitions",
+    "url": "https://mido.readthedocs.io/en/stable/meta_message_types.html",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Tempo is encoded in integer microseconds per quarter note. Meter and key metadata have finite encodings.",
+    "limitation": "Native modal, microtonal and nonstandard-meter semantics can exceed those metadata fields."
+  },
+  {
+    "id": "S09",
+    "title": "OpenAI Structured Outputs",
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Structured Outputs constrain supported output schemas, but semantic mistakes remain possible.",
+    "limitation": "Use provider-specific schema adapters plus independent musical validation."
+  },
+  {
+    "id": "S10",
+    "title": "OpenAI function calling",
+    "url": "https://developers.openai.com/api/docs/guides/function-calling",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Models request application-defined tools; the application decides whether and how they execute.",
+    "limitation": "No raw shell or arbitrary filesystem authority in composition tools."
+  },
+  {
+    "id": "S11",
+    "title": "OpenAI web search",
+    "url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Web search can return sources and citation information.",
+    "limitation": "Research availability and data handling depend on the selected model/tool combination."
+  },
+  {
+    "id": "S12",
+    "title": "OpenAI data controls",
+    "url": "https://developers.openai.com/api/docs/guides/your-data",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "API content is not used for training by default absent opt-in; retention and feature-specific exceptions still apply.",
+    "limitation": "store:false is not a zero-retention guarantee. Recheck current account and endpoint conditions."
+  },
+  {
+    "id": "S13",
+    "title": "OpenAI agent safety",
+    "url": "https://developers.openai.com/api/docs/guides/agent-builder-safety",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Untrusted content, prompt injection and privileged tools require explicit safety boundaries.",
+    "limitation": "A structured format alone is not a security boundary."
+  },
+  {
+    "id": "S14",
+    "title": "OpenAI evaluation guidance",
+    "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Task-specific evaluation should include human judgment and representative cases.",
+    "limitation": "Do not treat an automated musical score as proof of emotional success."
+  },
+  {
+    "id": "S15",
+    "title": "OpenAI API-key safety",
+    "url": "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Developer secrets should not be exposed in client code or repositories.",
+    "limitation": "A user-supplied desktop key also needs native credential handling; local malware remains a risk."
+  },
+  {
+    "id": "S16",
+    "title": "ChatGPT and API billing",
+    "url": "https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "ChatGPT and API billing are separate systems.",
+    "limitation": "No current model price or subscription allowance is assumed in the plan."
+  },
+  {
+    "id": "S17",
+    "title": "Three.js WebGLRenderer",
+    "url": "https://threejs.org/docs/pages/WebGLRenderer.html",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "The current WebGLRenderer requires WebGL2.",
+    "limitation": "Capability detection and a non-3D fallback are mandatory."
+  },
+  {
+    "id": "S18",
+    "title": "Threlte render modes",
+    "url": "https://threlte.xyz/docs/learn/basics/render-modes/",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Threlte provides continuously running and controlled rendering modes.",
+    "limitation": "Evaluate compatibility with pinned Svelte and Three.js versions before adoption."
+  },
+  {
+    "id": "S19",
+    "title": "Microsoft WebView2 distribution",
+    "url": "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Microsoft documents Evergreen and Fixed Version runtime distribution approaches.",
+    "limitation": "Installer/runtime patch strategy must be selected and tested."
+  },
+  {
+    "id": "S20",
+    "title": "Svelte overview",
+    "url": "https://svelte.dev/docs/svelte/overview",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Svelte provides a compiled component interface model.",
+    "limitation": "Static bundled assets, not a remotely hosted development server, are the production target."
+  },
+  {
+    "id": "S21",
+    "title": "Tauri architecture",
+    "url": "https://v2.tauri.app/concept/architecture/",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Tauri combines a Rust core and webview for standalone applications.",
+    "limitation": "Tauri is optional for a companion desktop app, not the VST3 wrapper."
+  },
+  {
+    "id": "S22",
+    "title": "JUCE licence agreement",
+    "url": "https://juce.com/legal/juce-8-licence/",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "JUCE publishes licence terms that must be reviewed for the chosen distribution model.",
+    "limitation": "No legal clearance or licence entitlement is asserted by this package."
+  },
+  {
+    "id": "S23",
+    "title": "VST3 SDK repository licence",
+    "url": "https://raw.githubusercontent.com/steinbergmedia/vst3sdk/master/LICENSE.txt",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "The retrieved SDK licence text is MIT.",
+    "limitation": "Review the pinned SDK, dependencies, notices and branding requirements before release."
+  },
+  {
+    "id": "S24",
+    "title": "Suno Exclude guidance",
+    "url": "https://help.suno.com/en/articles/3161921",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "Suno documents an Exclude field for unwanted elements.",
+    "limitation": "SIGNATURE borrows a familiar interaction pattern; it does not use or depend on Suno APIs or claim syntax compatibility."
+  },
+  {
+    "id": "S25",
+    "title": "Reduced-motion preference",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+    "retrieved_on": "2026-10-02",
+    "verified_boundary": "The web platform exposes an operating-system reduced-motion preference.",
+    "limitation": "SIGNATURE must also offer its own persistent motion controls."
+  }
+]

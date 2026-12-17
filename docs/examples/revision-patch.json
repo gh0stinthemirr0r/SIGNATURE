@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "request_id": "req.fixture.revision",
+  "project_id": "project.export.fixture",
+  "base_revision": 1,
+  "allowed_part_ids": [
+    "bass"
+  ],
+  "allowed_range": {
+    "start_q": {
+      "n": "25",
+      "d": "4"
+    },
+    "end_q": {
+      "n": "25",
+      "d": "1"
+    }
+  },
+  "allowed_dimensions": [
+    "pitch"
+  ],
+  "operations": [
+    {
+      "op": "replace_notes",
+      "part_id": "bass",
+      "remove_note_ids": [
+        "bass.n1"
+      ],
+      "notes": [
+        {
+          "id": "bass.n1",
+          "at_q": {
+            "n": "25",
+            "d": "2"
+          },
+          "duration_q": {
+            "n": "23",
+            "d": "4"
+          },
+          "midi_note": 40,
+          "spelling": "E2",
+          "velocity": 72,
+          "origin": "authored_fixture"
+        }
+      ]
+    }
+  ],
+  "summary": "Illustrative pitch-only bass edit; no timing or other-part changes. Requires independent authorization and acceptance."
+}

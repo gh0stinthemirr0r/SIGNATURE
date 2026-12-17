@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "style.ambient",
+    "name": "Ambient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dark-ambient",
+    "name": "Dark ambient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.drone",
+    "name": "Drone",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.space-ambient",
+    "name": "Space ambient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.isolationist-ambient",
+    "name": "Isolationist ambient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chillout",
+    "name": "Chillout",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.downtempo",
+    "name": "Downtempo",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.trip-hop",
+    "name": "Trip-hop",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.illbient",
+    "name": "Illbient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.psybient",
+    "name": "Psybient",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ambient-dub",
+    "name": "Ambient dub",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dub-techno",
+    "name": "Dub techno",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.lounge",
+    "name": "Lounge",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.balearic-beat",
+    "name": "Balearic beat",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chillwave",
+    "name": "Chillwave",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.vaporwave",
+    "name": "Vaporwave",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.mallsoft",
+    "name": "Mallsoft",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dreampunk",
+    "name": "Dreampunk",
+    "navigation_group": "Ambient and downtempo",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.house",
+    "name": "House",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.deep-house",
+    "name": "Deep house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.soulful-house",
+    "name": "Soulful house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chicago-house",
+    "name": "Chicago house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.acid-house",
+    "name": "Acid house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.french-house",
+    "name": "French house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.disco-house",
+    "name": "Disco house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.funky-house",
+    "name": "Funky house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-house",
+    "name": "Progressive house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.tech-house",
+    "name": "Tech house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.minimal-house",
+    "name": "Minimal house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.microhouse",
+    "name": "Microhouse",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.afro-house",
+    "name": "Afro house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.organic-house",
+    "name": "Organic house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.future-house",
+    "name": "Future house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electro-house",
+    "name": "Electro house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ghetto-house",
+    "name": "Ghetto house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.lo-fi-house",
+    "name": "Lo-fi house",
+    "navigation_group": "House",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.techno",
+    "name": "Techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.detroit-techno",
+    "name": "Detroit techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.minimal-techno",
+    "name": "Minimal techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dub-oriented-techno",
+    "name": "Dub-oriented techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.industrial-techno",
+    "name": "Industrial techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.acid-techno",
+    "name": "Acid techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hard-techno",
+    "name": "Hard techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hypnotic-techno",
+    "name": "Hypnotic techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.melodic-techno",
+    "name": "Melodic techno",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.schranz",
+    "name": "Schranz",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electro",
+    "name": "Electro",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electroclash",
+    "name": "Electroclash",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ebm",
+    "name": "EBM",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.new-beat",
+    "name": "New beat",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.techno-bass",
+    "name": "Techno bass",
+    "navigation_group": "Techno",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.trance",
+    "name": "Trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-trance",
+    "name": "Progressive trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.uplifting-trance",
+    "name": "Uplifting trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.psytrance",
+    "name": "Psytrance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.goa-trance",
+    "name": "Goa trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dark-psytrance",
+    "name": "Dark psytrance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.forest-psytrance",
+    "name": "Forest psytrance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.full-on-psytrance",
+    "name": "Full-on psytrance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hard-trance",
+    "name": "Hard trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.tech-trance",
+    "name": "Tech trance",
+    "navigation_group": "Trance",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.breakbeat",
+    "name": "Breakbeat",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.big-beat",
+    "name": "Big beat",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-breaks",
+    "name": "Progressive breaks",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.nu-skool-breaks",
+    "name": "Nu skool breaks",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.uk-garage",
+    "name": "UK garage",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.2-step-garage",
+    "name": "2-step garage",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.speed-garage",
+    "name": "Speed garage",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bassline",
+    "name": "Bassline",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.future-garage",
+    "name": "Future garage",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dubstep",
+    "name": "Dubstep",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-dubstep",
+    "name": "Post-dubstep",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.brostep",
+    "name": "Brostep",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.riddim-dubstep",
+    "name": "Riddim dubstep",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.uk-bass",
+    "name": "UK bass",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.footwork",
+    "name": "Footwork",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.juke",
+    "name": "Juke",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jersey-club",
+    "name": "Jersey club",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.baltimore-club",
+    "name": "Baltimore club",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.miami-bass",
+    "name": "Miami bass",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.breakcore",
+    "name": "Breakcore",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.idm",
+    "name": "IDM",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.glitch",
+    "name": "Glitch",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.glitch-hop",
+    "name": "Glitch hop",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.wonky",
+    "name": "Wonky",
+    "navigation_group": "Breaks and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.drum-and-bass",
+    "name": "Drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jungle",
+    "name": "Jungle",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ragga-jungle",
+    "name": "Ragga jungle",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.liquid-drum-and-bass",
+    "name": "Liquid drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.atmospheric-drum-and-bass",
+    "name": "Atmospheric drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.intelligent-drum-and-bass",
+    "name": "Intelligent drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.neurofunk",
+    "name": "Neurofunk",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.techstep",
+    "name": "Techstep",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.darkstep",
+    "name": "Darkstep",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jump-up",
+    "name": "Jump-up",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.drumfunk",
+    "name": "Drumfunk",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.minimal-drum-and-bass",
+    "name": "Minimal drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.halftime-drum-and-bass",
+    "name": "Halftime drum and bass",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.crossbreed",
+    "name": "Crossbreed",
+    "navigation_group": "Drum and bass",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.synth-pop",
+    "name": "Synth-pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electropop",
+    "name": "Electropop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.indietronica",
+    "name": "Indietronica",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dark-pop",
+    "name": "Dark pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dream-pop",
+    "name": "Dream pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.coldwave",
+    "name": "Coldwave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.darkwave",
+    "name": "Darkwave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.synthwave",
+    "name": "Synthwave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.retrowave",
+    "name": "Retrowave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.darksynth",
+    "name": "Darksynth",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.witch-house",
+    "name": "Witch house",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.industrial-pop",
+    "name": "Industrial pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.futurepop",
+    "name": "Futurepop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.minimal-wave",
+    "name": "Minimal wave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.new-wave",
+    "name": "New wave",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hyperpop",
+    "name": "Hyperpop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.art-pop",
+    "name": "Art pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.experimental-pop",
+    "name": "Experimental pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.glitch-pop",
+    "name": "Glitch pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.alternative-pop",
+    "name": "Alternative pop",
+    "navigation_group": "Electronic pop and dark electronics",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hip-hop",
+    "name": "Hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.boom-bap",
+    "name": "Boom bap",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jazz-rap",
+    "name": "Jazz rap",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.lo-fi-hip-hop",
+    "name": "Lo-fi hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.instrumental-hip-hop",
+    "name": "Instrumental hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.alternative-hip-hop",
+    "name": "Alternative hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.abstract-hip-hop",
+    "name": "Abstract hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.experimental-hip-hop",
+    "name": "Experimental hip-hop",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.trip-hop-rap-fusion",
+    "name": "Trip-hop rap fusion",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.trap",
+    "name": "Trap",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.drill",
+    "name": "Drill",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.uk-drill",
+    "name": "UK drill",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.cloud-rap",
+    "name": "Cloud rap",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.phonk",
+    "name": "Phonk",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.alternative-r-b",
+    "name": "Alternative R&B",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.contemporary-r-b",
+    "name": "Contemporary R&B",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.neo-soul",
+    "name": "Neo soul",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.new-jack-swing",
+    "name": "New jack swing",
+    "navigation_group": "Hip-hop and R&B",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.rock",
+    "name": "Rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.alternative-rock",
+    "name": "Alternative rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.indie-rock",
+    "name": "Indie rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.art-rock",
+    "name": "Art rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-rock",
+    "name": "Progressive rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.math-rock",
+    "name": "Math rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-rock",
+    "name": "Post-rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.shoegaze",
+    "name": "Shoegaze",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.noise-rock",
+    "name": "Noise rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.experimental-rock",
+    "name": "Experimental rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.psychedelic-rock",
+    "name": "Psychedelic rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.space-rock",
+    "name": "Space rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.krautrock",
+    "name": "Krautrock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.garage-rock",
+    "name": "Garage rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.surf-rock",
+    "name": "Surf rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jangle-pop",
+    "name": "Jangle pop",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.britpop",
+    "name": "Britpop",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.gothic-rock",
+    "name": "Gothic rock",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-punk",
+    "name": "Post-punk",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.no-wave",
+    "name": "No wave",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.grunge",
+    "name": "Grunge",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.emo",
+    "name": "Emo",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.midwest-emo",
+    "name": "Midwest emo",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.slowcore",
+    "name": "Slowcore",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.sadcore",
+    "name": "Sadcore",
+    "navigation_group": "Rock and alternative",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.heavy-metal",
+    "name": "Heavy metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-metal",
+    "name": "Progressive metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.djent",
+    "name": "Djent",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.technical-metal",
+    "name": "Technical metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.mathcore",
+    "name": "Mathcore",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.metalcore",
+    "name": "Metalcore",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.deathcore",
+    "name": "Deathcore",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.death-metal",
+    "name": "Death metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.technical-death-metal",
+    "name": "Technical death metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.melodic-death-metal",
+    "name": "Melodic death metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.black-metal",
+    "name": "Black metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.atmospheric-black-metal",
+    "name": "Atmospheric black metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.blackgaze",
+    "name": "Blackgaze",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-metal",
+    "name": "Post-metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.doom-metal",
+    "name": "Doom metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.funeral-doom",
+    "name": "Funeral doom",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.sludge-metal",
+    "name": "Sludge metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.stoner-metal",
+    "name": "Stoner metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.thrash-metal",
+    "name": "Thrash metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.groove-metal",
+    "name": "Groove metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.industrial-metal",
+    "name": "Industrial metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.symphonic-metal",
+    "name": "Symphonic metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.power-metal",
+    "name": "Power metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.avant-garde-metal",
+    "name": "Avant-garde metal",
+    "navigation_group": "Metal",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.punk-rock",
+    "name": "Punk rock",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hardcore-punk",
+    "name": "Hardcore punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-hardcore",
+    "name": "Post-hardcore",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": true,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.melodic-hardcore",
+    "name": "Melodic hardcore",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.screamo",
+    "name": "Screamo",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.emocore",
+    "name": "Emocore",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.pop-punk",
+    "name": "Pop punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.skate-punk",
+    "name": "Skate punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.street-punk",
+    "name": "Street punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.crust-punk",
+    "name": "Crust punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.d-beat",
+    "name": "D-beat",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.powerviolence",
+    "name": "Powerviolence",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.grindcore",
+    "name": "Grindcore",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.noise-punk",
+    "name": "Noise punk",
+    "navigation_group": "Punk and hardcore",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jazz",
+    "name": "Jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.swing",
+    "name": "Swing",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bebop",
+    "name": "Bebop",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hard-bop",
+    "name": "Hard bop",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.cool-jazz",
+    "name": "Cool jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.modal-jazz",
+    "name": "Modal jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.post-bop",
+    "name": "Post-bop",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.free-jazz",
+    "name": "Free jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.avant-garde-jazz",
+    "name": "Avant-garde jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jazz-fusion",
+    "name": "Jazz fusion",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.jazz-funk",
+    "name": "Jazz-funk",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.soul-jazz",
+    "name": "Soul jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.nu-jazz",
+    "name": "Nu jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.acid-jazz",
+    "name": "Acid jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.latin-jazz",
+    "name": "Latin jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chamber-jazz",
+    "name": "Chamber jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.gypsy-jazz",
+    "name": "Gypsy jazz",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.third-stream",
+    "name": "Third stream",
+    "navigation_group": "Jazz",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.blues",
+    "name": "Blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.delta-blues",
+    "name": "Delta blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chicago-blues",
+    "name": "Chicago blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electric-blues",
+    "name": "Electric blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.country-blues",
+    "name": "Country blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.piedmont-blues",
+    "name": "Piedmont blues",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.blues-rock",
+    "name": "Blues rock",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.soul",
+    "name": "Soul",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.southern-soul",
+    "name": "Southern soul",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.psychedelic-soul",
+    "name": "Psychedelic soul",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.funk",
+    "name": "Funk",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.p-funk",
+    "name": "P-funk",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.disco",
+    "name": "Disco",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.boogie",
+    "name": "Boogie",
+    "navigation_group": "Blues soul and funk",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.folk",
+    "name": "Folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.contemporary-folk",
+    "name": "Contemporary folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.indie-folk",
+    "name": "Indie folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.folk-rock",
+    "name": "Folk rock",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.psychedelic-folk",
+    "name": "Psychedelic folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.chamber-folk",
+    "name": "Chamber folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.americana",
+    "name": "Americana",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bluegrass",
+    "name": "Bluegrass",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.progressive-bluegrass",
+    "name": "Progressive bluegrass",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.country",
+    "name": "Country",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.alternative-country",
+    "name": "Alternative country",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.outlaw-country",
+    "name": "Outlaw country",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.honky-tonk",
+    "name": "Honky-tonk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.western-swing",
+    "name": "Western swing",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.country-rock",
+    "name": "Country rock",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.celtic-folk",
+    "name": "Celtic folk",
+    "navigation_group": "Folk and country",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.baroque-inspired",
+    "name": "Baroque-inspired",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.classical-era-inspired",
+    "name": "Classical-era-inspired",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.romantic-inspired",
+    "name": "Romantic-inspired",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.impressionist-inspired",
+    "name": "Impressionist-inspired",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.minimalist-concert-music",
+    "name": "Minimalist concert music",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.postminimalist",
+    "name": "Postminimalist",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.contemporary-chamber",
+    "name": "Contemporary chamber",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.string-quartet-writing",
+    "name": "String quartet writing",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.solo-piano-composition",
+    "name": "Solo piano composition",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.electroacoustic",
+    "name": "Electroacoustic",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.musique-concrete",
+    "name": "Musique concrete",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.spectral-inspired-composition",
+    "name": "Spectral-inspired composition",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.serial-technique-study",
+    "name": "Serial technique study",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.aleatoric-composition",
+    "name": "Aleatoric composition",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.cinematic-underscore",
+    "name": "Cinematic underscore",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ambient-score",
+    "name": "Ambient score",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hybrid-orchestral-score",
+    "name": "Hybrid orchestral score",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.game-score-loop-composition",
+    "name": "Game-score loop composition",
+    "navigation_group": "Concert composition and scoring",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bossa-nova",
+    "name": "Bossa nova",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.samba",
+    "name": "Samba",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.samba-jazz",
+    "name": "Samba-jazz",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.choro",
+    "name": "Choro",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.salsa",
+    "name": "Salsa",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.son-cubano",
+    "name": "Son cubano",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.mambo",
+    "name": "Mambo",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.cha-cha-cha",
+    "name": "Cha-cha-cha",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bolero",
+    "name": "Bolero",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.tango",
+    "name": "Tango",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.nuevo-tango",
+    "name": "Nuevo tango",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.cumbia",
+    "name": "Cumbia",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.bachata",
+    "name": "Bachata",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.merengue",
+    "name": "Merengue",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.reggaeton",
+    "name": "Reggaeton",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dembow",
+    "name": "Dembow",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dub",
+    "name": "Dub",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.reggae",
+    "name": "Reggae",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.roots-reggae",
+    "name": "Roots reggae",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.ska",
+    "name": "Ska",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.rocksteady",
+    "name": "Rocksteady",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.dancehall",
+    "name": "Dancehall",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.soca",
+    "name": "Soca",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.calypso",
+    "name": "Calypso",
+    "navigation_group": "Latin and Caribbean",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.gagaku",
+    "name": "Gagaku",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.shakuhachi-solo-tradition",
+    "name": "Shakuhachi solo tradition",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.pansori",
+    "name": "Pansori",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.gamelan",
+    "name": "Gamelan",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.qawwali",
+    "name": "Qawwali",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.hindustani-instrumental-tradition",
+    "name": "Hindustani instrumental tradition",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.carnatic-instrumental-tradition",
+    "name": "Carnatic instrumental tradition",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.flamenco",
+    "name": "Flamenco",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.fado",
+    "name": "Fado",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.gnawa",
+    "name": "Gnawa",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.highlife",
+    "name": "Highlife",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.afrobeat",
+    "name": "Afrobeat",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.juju",
+    "name": "Juju",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.taarab",
+    "name": "Taarab",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.klezmer",
+    "name": "Klezmer",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  },
+  {
+    "id": "style.balkan-brass",
+    "name": "Balkan brass",
+    "navigation_group": "Tradition-specific research candidates",
+    "state": "candidate_unresearched",
+    "generation_enabled": false,
+    "initial_review_cohort": false,
+    "source_ids": [],
+    "note": "Proposed catalog/navigation label; traits, lineage and defaults require scoped research and review."
+  }
+]

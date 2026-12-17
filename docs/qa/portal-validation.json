@@ -1,0 +1,32 @@
+{
+  "scope": "documentation_portal_only_not_product_UI",
+  "execution_note": "Chromium container policy blocks file URLs; the exact bundled HTML was evaluated via set_content without a server or external requests. Direct file-URL launch was not tested in this environment.",
+  "checks": [
+    {
+      "name": "Desktop portal load",
+      "status": "passed",
+      "detail": "One active document; bundled HTML evaluated in memory at 1440x1060."
+    },
+    {
+      "name": "Search",
+      "status": "passed",
+      "detail": "Full-text search narrowed navigation to 26 documents."
+    },
+    {
+      "name": "Feature navigation",
+      "status": "passed",
+      "detail": "Per-part export specification opens without a server."
+    },
+    {
+      "name": "Mobile layout",
+      "status": "passed",
+      "detail": "390px viewport without page-level horizontal overflow."
+    },
+    {
+      "name": "Offline/no-script-errors",
+      "status": "passed",
+      "detail": "No external network requests or JavaScript errors."
+    }
+  ],
+  "errors": []
+}

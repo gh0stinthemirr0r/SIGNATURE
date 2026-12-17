@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "id": "signature.example.common_tones",
+  "version": "0.1.0",
+  "name": "Common-tone example — documentation only",
+  "kind": "knowledge",
+  "readiness": "draft",
+  "operations": [
+    "explain"
+  ],
+  "requires": {
+    "engine_version": "unbuilt",
+    "operators": [],
+    "packs": []
+  },
+  "files": [
+    "research.md",
+    "examples.json"
+  ],
+  "rights": {
+    "status": "original",
+    "note": "Original documentation fixture; no third-party music included."
+  },
+  "runtime_policy": "inert_only"
+}

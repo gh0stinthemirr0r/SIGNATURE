@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import { inspectScore, pitchLabel } from '../ui/src/exploration.ts';
+const q=n=>({n:String(n),d:'1'});
+const note=(at,duration,pitch,velocity)=>({id:String(at),at_q:q(at),duration_q:q(duration),midi_note:pitch,velocity});
+const score={parts:[{id:'pad',name:'Pad',notes:[note(0,4,60,80),note(4,4,64,100)]},{id:'bass',name:'Bass',notes:[note(2,1,36,60)]}]};
+assert.deepEqual(inspectScore(score,'pad',2,4).notes.map(n=>n.midi_note),[60], 'Include overlapping sustains; exclude notes starting at the range end');
+const all=inspectScore(score,'',0,8);
+assert.equal(all.pitches[0],2); assert.equal(all.velocity,80); assert.equal(all.low,36); assert.equal(all.high,64);
+assert.equal(inspectScore(score,'bass',3,8).notes.length,0,'Exclude notes ending at range start');
+assert.equal(inspectScore(undefined,'',0,0).notes.length,0); assert.equal(pitchLabel(60),'C4');
+console.log('Explorer: overlap boundaries, part isolation, pitch counts, velocity, range and empty state passed.');

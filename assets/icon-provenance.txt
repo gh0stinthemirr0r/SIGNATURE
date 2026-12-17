@@ -1,0 +1,4 @@
+Generated with the built-in image_gen tool on 2026-10-07. Original RGBA PNG preserved without pixel edits. JUCE derives platform icon sizes at build time.
+
+Prompt:
+Use case: logo-brand. Create one premium application icon for SIGNATURE, a cerebral electronic music composition studio. Transparent background with real alpha. A bold sculptural S-shaped continuous ribbon, suggesting a sound wave and connected neural pathways, polished pale platinum with restrained sea-glass teal accents. Elegant, precise, minimal silhouette readable at 32 pixels. Centered square composition, generous safe margin, no text, no letters besides the implied abstract S, no enclosing square tile, no background, no ground shadow, no tiny decorative particles. Crisp clean edges, subtle dimensional depth. Deliver a single isolated icon.

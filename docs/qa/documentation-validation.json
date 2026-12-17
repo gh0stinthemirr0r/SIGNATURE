@@ -1,0 +1,60 @@
+{
+  "scope": "documentation_and_authored_fixtures_only",
+  "application_implemented": false,
+  "fl_studio_tests_run": false,
+  "executed_at_utc": "2026-10-02T18:09:26.506301+00:00",
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "JSON readability",
+      "status": "passed",
+      "detail": "29 JSON files parsed."
+    },
+    {
+      "name": "Schemas and examples",
+      "status": "passed",
+      "detail": "8 schemas valid; 9 example/schema pairs passed."
+    },
+    {
+      "name": "Negative contract cases",
+      "status": "passed",
+      "detail": "Combined/grouped export modes and three invalid rational encodings rejected."
+    },
+    {
+      "name": "Full-song arithmetic",
+      "status": "passed",
+      "detail": "52 bars / 8 sections / 9 parts / 194 quarter units / 740/7 seconds verified."
+    },
+    {
+      "name": "Score and patch semantics",
+      "status": "passed",
+      "detail": "14 authored fixture notes and pitch-only patch semantics checked."
+    },
+    {
+      "name": "Independent MIDI reconstruction",
+      "status": "passed",
+      "detail": "3 Type 0 files independently decoded; exact isolated notes, shared maps/origin/end, hashes and tempo precision verified."
+    },
+    {
+      "name": "Catalog readiness",
+      "status": "passed",
+      "detail": "566 distinct-within-catalog candidates remain explicitly unresearched."
+    },
+    {
+      "name": "Requirement/phase traceability",
+      "status": "passed",
+      "detail": "50 requirements / 24 features / 11 acyclic phases linked; product tests remain not run."
+    },
+    {
+      "name": "Local documentation links",
+      "status": "passed",
+      "detail": "129 local Markdown links resolve within docs."
+    },
+    {
+      "name": "Inert example package",
+      "status": "passed",
+      "detail": "Inert draft package references real local files and claims no executable support."
+    }
+  ]
+}

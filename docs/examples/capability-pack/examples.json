@@ -1,0 +1,19 @@
+{
+  "status": "authored_example_only",
+  "example": {
+    "first_voicing": [
+      "D4",
+      "F4",
+      "A4"
+    ],
+    "second_voicing": [
+      "D4",
+      "G4",
+      "B4"
+    ],
+    "unchanged_spelled_note": [
+      "D4"
+    ]
+  },
+  "limitations": "Simple set comparison illustration, not a complete voice-leading analysis."
+}

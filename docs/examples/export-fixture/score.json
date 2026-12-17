@@ -1,0 +1,400 @@
+{
+  "schema_version": "0.1.0",
+  "project_id": "project.export.fixture",
+  "revision": 1,
+  "status": "authored_fixture",
+  "seed": "0",
+  "engine_version": "documentation-fixture-not-product",
+  "duration_q": {
+    "n": "25",
+    "d": "1"
+  },
+  "tempo_events": [
+    {
+      "at_q": {
+        "n": "0",
+        "d": "1"
+      },
+      "bpm": "112",
+      "beat_unit_q": {
+        "n": "1",
+        "d": "1"
+      },
+      "quarter_bpm": {
+        "n": "112",
+        "d": "1"
+      },
+      "shape": "step"
+    }
+  ],
+  "meter_events": [
+    {
+      "at_q": {
+        "n": "0",
+        "d": "1"
+      },
+      "meter": {
+        "numerator": 7,
+        "denominator": 8,
+        "groups": [
+          2,
+          2,
+          3
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "7",
+        "d": "2"
+      },
+      "meter": {
+        "numerator": 11,
+        "denominator": 16,
+        "groups": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "25",
+        "d": "4"
+      },
+      "meter": {
+        "numerator": 7,
+        "denominator": 8,
+        "groups": [
+          2,
+          2,
+          3
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "39",
+        "d": "4"
+      },
+      "meter": {
+        "numerator": 11,
+        "denominator": 16,
+        "groups": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "25",
+        "d": "2"
+      },
+      "meter": {
+        "numerator": 7,
+        "denominator": 8,
+        "groups": [
+          2,
+          2,
+          3
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "16",
+        "d": "1"
+      },
+      "meter": {
+        "numerator": 11,
+        "denominator": 16,
+        "groups": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "75",
+        "d": "4"
+      },
+      "meter": {
+        "numerator": 7,
+        "denominator": 8,
+        "groups": [
+          2,
+          2,
+          3
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    },
+    {
+      "at_q": {
+        "n": "89",
+        "d": "4"
+      },
+      "meter": {
+        "numerator": 11,
+        "denominator": 16,
+        "groups": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "unit_semantics": "whole_note_fraction"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "kick",
+      "name": "Kick",
+      "instrument_profile": "percussion.kick",
+      "notes": [
+        {
+          "id": "kick.n0",
+          "at_q": {
+            "n": "0",
+            "d": "1"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n1",
+          "at_q": {
+            "n": "7",
+            "d": "2"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n2",
+          "at_q": {
+            "n": "25",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n3",
+          "at_q": {
+            "n": "39",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n4",
+          "at_q": {
+            "n": "25",
+            "d": "2"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n5",
+          "at_q": {
+            "n": "16",
+            "d": "1"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n6",
+          "at_q": {
+            "n": "75",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "kick.n7",
+          "at_q": {
+            "n": "89",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "1",
+            "d": "4"
+          },
+          "midi_note": 36,
+          "spelling": "C2",
+          "velocity": 85,
+          "origin": "authored_fixture"
+        }
+      ],
+      "controllers": []
+    },
+    {
+      "id": "bass",
+      "name": "Synth Bass",
+      "instrument_profile": "synth.bass",
+      "notes": [
+        {
+          "id": "bass.n0",
+          "at_q": {
+            "n": "25",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "23",
+            "d": "4"
+          },
+          "midi_note": 38,
+          "spelling": "D2",
+          "velocity": 76,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "bass.n1",
+          "at_q": {
+            "n": "25",
+            "d": "2"
+          },
+          "duration_q": {
+            "n": "23",
+            "d": "4"
+          },
+          "midi_note": 41,
+          "spelling": "F2",
+          "velocity": 72,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "bass.n2",
+          "at_q": {
+            "n": "75",
+            "d": "4"
+          },
+          "duration_q": {
+            "n": "23",
+            "d": "4"
+          },
+          "midi_note": 43,
+          "spelling": "G2",
+          "velocity": 74,
+          "origin": "authored_fixture"
+        }
+      ],
+      "controllers": []
+    },
+    {
+      "id": "pad",
+      "name": "Pad",
+      "instrument_profile": "synth.pad",
+      "notes": [
+        {
+          "id": "pad.n0",
+          "at_q": {
+            "n": "0",
+            "d": "1"
+          },
+          "duration_q": {
+            "n": "25",
+            "d": "1"
+          },
+          "midi_note": 62,
+          "spelling": "D4",
+          "velocity": 60,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "pad.n1",
+          "at_q": {
+            "n": "0",
+            "d": "1"
+          },
+          "duration_q": {
+            "n": "25",
+            "d": "1"
+          },
+          "midi_note": 65,
+          "spelling": "F4",
+          "velocity": 60,
+          "origin": "authored_fixture"
+        },
+        {
+          "id": "pad.n2",
+          "at_q": {
+            "n": "0",
+            "d": "1"
+          },
+          "duration_q": {
+            "n": "25",
+            "d": "1"
+          },
+          "midi_note": 69,
+          "spelling": "A4",
+          "velocity": 60,
+          "origin": "authored_fixture"
+        }
+      ],
+      "controllers": []
+    }
+  ]
+}

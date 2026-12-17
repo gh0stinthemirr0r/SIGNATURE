@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-02",
+  "build": "startup-layout-fix",
+  "method": "Windows Computer Use screenshot and accessibility inspection",
+  "verified": [
+    "Initial standalone workspace visible without resizing",
+    "Local engine bridge active",
+    "Current Style and Include fields visible",
+    "Generate candidate from default brief via native UI: 36 measures, 8 parts, 1052 notes"
+  ],
+  "not_verified": [
+    "Full UI workflow",
+    "Audio listening",
+    "3D scene after generation",
+    "FL Studio hosting"
+  ]
+}

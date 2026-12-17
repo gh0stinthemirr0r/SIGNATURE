@@ -1,0 +1,133 @@
+id,name,navigation_group,state,ranges_verified,target_mapping_verified
+instrument.kick,Kick,Drums and percussion,candidate_unresearched,False,False
+instrument.snare,Snare,Drums and percussion,candidate_unresearched,False,False
+instrument.rimshot,Rimshot,Drums and percussion,candidate_unresearched,False,False
+instrument.clap,Clap,Drums and percussion,candidate_unresearched,False,False
+instrument.closed-hi-hat,Closed hi-hat,Drums and percussion,candidate_unresearched,False,False
+instrument.open-hi-hat,Open hi-hat,Drums and percussion,candidate_unresearched,False,False
+instrument.pedal-hi-hat,Pedal hi-hat,Drums and percussion,candidate_unresearched,False,False
+instrument.ride-cymbal,Ride cymbal,Drums and percussion,candidate_unresearched,False,False
+instrument.crash-cymbal,Crash cymbal,Drums and percussion,candidate_unresearched,False,False
+instrument.splash-cymbal,Splash cymbal,Drums and percussion,candidate_unresearched,False,False
+instrument.china-cymbal,China cymbal,Drums and percussion,candidate_unresearched,False,False
+instrument.rack-tom,Rack tom,Drums and percussion,candidate_unresearched,False,False
+instrument.floor-tom,Floor tom,Drums and percussion,candidate_unresearched,False,False
+instrument.electronic-percussion,Electronic percussion,Drums and percussion,candidate_unresearched,False,False
+instrument.shaker,Shaker,Drums and percussion,candidate_unresearched,False,False
+instrument.tambourine,Tambourine,Drums and percussion,candidate_unresearched,False,False
+instrument.cowbell,Cowbell,Drums and percussion,candidate_unresearched,False,False
+instrument.claves,Claves,Drums and percussion,candidate_unresearched,False,False
+instrument.woodblock,Woodblock,Drums and percussion,candidate_unresearched,False,False
+instrument.congas,Congas,Drums and percussion,candidate_unresearched,False,False
+instrument.bongos,Bongos,Drums and percussion,candidate_unresearched,False,False
+instrument.timbales,Timbales,Drums and percussion,candidate_unresearched,False,False
+instrument.cajon,Cajon,Drums and percussion,candidate_unresearched,False,False
+instrument.djembe,Djembe,Drums and percussion,candidate_unresearched,False,False
+instrument.frame-drum,Frame drum,Drums and percussion,candidate_unresearched,False,False
+instrument.taiko,Taiko,Drums and percussion,candidate_unresearched,False,False
+instrument.tabla,Tabla,Drums and percussion,candidate_unresearched,False,False
+instrument.darbuka,Darbuka,Drums and percussion,candidate_unresearched,False,False
+instrument.brush-snare,Brush snare,Drums and percussion,candidate_unresearched,False,False
+instrument.handclap-layer,Handclap layer,Drums and percussion,candidate_unresearched,False,False
+instrument.full-drum-kit,Full drum kit,Drums and percussion,candidate_unresearched,False,False
+instrument.electric-bass,Electric bass,Bass,candidate_unresearched,False,False
+instrument.fretless-bass,Fretless bass,Bass,candidate_unresearched,False,False
+instrument.upright-bass,Upright bass,Bass,candidate_unresearched,False,False
+instrument.synth-bass,Synth bass,Bass,candidate_unresearched,False,False
+instrument.sub-bass,Sub-bass,Bass,candidate_unresearched,False,False
+instrument.fm-bass,FM bass,Bass,candidate_unresearched,False,False
+instrument.acid-bass,Acid bass,Bass,candidate_unresearched,False,False
+instrument.picked-bass,Picked bass,Bass,candidate_unresearched,False,False
+instrument.slap-bass,Slap bass,Bass,candidate_unresearched,False,False
+instrument.acoustic-piano,Acoustic piano,Keyboards,candidate_unresearched,False,False
+instrument.electric-piano,Electric piano,Keyboards,candidate_unresearched,False,False
+instrument.prepared-piano,Prepared piano,Keyboards,candidate_unresearched,False,False
+instrument.organ,Organ,Keyboards,candidate_unresearched,False,False
+instrument.clavinet,Clavinet,Keyboards,candidate_unresearched,False,False
+instrument.harpsichord,Harpsichord,Keyboards,candidate_unresearched,False,False
+instrument.accordion,Accordion,Keyboards,candidate_unresearched,False,False
+instrument.celesta,Celesta,Keyboards,candidate_unresearched,False,False
+instrument.lead-synth,Lead synth,Synth roles,candidate_unresearched,False,False
+instrument.synth-pad,Synth pad,Synth roles,candidate_unresearched,False,False
+instrument.low-pad-layer,Low pad layer,Synth roles,candidate_unresearched,False,False
+instrument.mid-texture-pad,Mid texture pad,Synth roles,candidate_unresearched,False,False
+instrument.high-shimmer-pad,High shimmer pad,Synth roles,candidate_unresearched,False,False
+instrument.arpeggiator,Arpeggiator,Synth roles,candidate_unresearched,False,False
+instrument.pluck-synth,Pluck synth,Synth roles,candidate_unresearched,False,False
+instrument.drone-synth,Drone synth,Synth roles,candidate_unresearched,False,False
+instrument.chord-stab-synth,Chord stab synth,Synth roles,candidate_unresearched,False,False
+instrument.rhythmic-gate-synth,Rhythmic gate synth,Synth roles,candidate_unresearched,False,False
+instrument.sequence-synth,Sequence synth,Synth roles,candidate_unresearched,False,False
+instrument.midi-triggered-texture,MIDI-triggered texture,Synth roles,candidate_unresearched,False,False
+instrument.acoustic-guitar,Acoustic guitar,Plucked strings,candidate_unresearched,False,False
+instrument.electric-rhythm-guitar,Electric rhythm guitar,Plucked strings,candidate_unresearched,False,False
+instrument.electric-lead-guitar,Electric lead guitar,Plucked strings,candidate_unresearched,False,False
+instrument.classical-guitar,Classical guitar,Plucked strings,candidate_unresearched,False,False
+instrument.twelve-string-guitar,Twelve-string guitar,Plucked strings,candidate_unresearched,False,False
+instrument.baritone-guitar,Baritone guitar,Plucked strings,candidate_unresearched,False,False
+instrument.mandolin,Mandolin,Plucked strings,candidate_unresearched,False,False
+instrument.banjo,Banjo,Plucked strings,candidate_unresearched,False,False
+instrument.ukulele,Ukulele,Plucked strings,candidate_unresearched,False,False
+instrument.harp,Harp,Plucked strings,candidate_unresearched,False,False
+instrument.zither,Zither,Plucked strings,candidate_unresearched,False,False
+instrument.koto,Koto,Plucked strings,candidate_unresearched,False,False
+instrument.biwa,Biwa,Plucked strings,candidate_unresearched,False,False
+instrument.sitar,Sitar,Plucked strings,candidate_unresearched,False,False
+instrument.oud,Oud,Plucked strings,candidate_unresearched,False,False
+instrument.pipa,Pipa,Plucked strings,candidate_unresearched,False,False
+instrument.guzheng,Guzheng,Plucked strings,candidate_unresearched,False,False
+instrument.violin,Violin,Bowed strings,candidate_unresearched,False,False
+instrument.viola,Viola,Bowed strings,candidate_unresearched,False,False
+instrument.cello,Cello,Bowed strings,candidate_unresearched,False,False
+instrument.double-bass,Double bass,Bowed strings,candidate_unresearched,False,False
+instrument.string-ensemble,String ensemble,Bowed strings,candidate_unresearched,False,False
+instrument.divided-violin-section,Divided violin section,Bowed strings,candidate_unresearched,False,False
+instrument.divided-viola-section,Divided viola section,Bowed strings,candidate_unresearched,False,False
+instrument.divided-cello-section,Divided cello section,Bowed strings,candidate_unresearched,False,False
+instrument.erhu,Erhu,Bowed strings,candidate_unresearched,False,False
+instrument.flute,Flute,Woodwinds,candidate_unresearched,False,False
+instrument.piccolo,Piccolo,Woodwinds,candidate_unresearched,False,False
+instrument.alto-flute,Alto flute,Woodwinds,candidate_unresearched,False,False
+instrument.oboe,Oboe,Woodwinds,candidate_unresearched,False,False
+instrument.english-horn,English horn,Woodwinds,candidate_unresearched,False,False
+instrument.clarinet,Clarinet,Woodwinds,candidate_unresearched,False,False
+instrument.bass-clarinet,Bass clarinet,Woodwinds,candidate_unresearched,False,False
+instrument.bassoon,Bassoon,Woodwinds,candidate_unresearched,False,False
+instrument.contrabassoon,Contrabassoon,Woodwinds,candidate_unresearched,False,False
+instrument.soprano-saxophone,Soprano saxophone,Woodwinds,candidate_unresearched,False,False
+instrument.alto-saxophone,Alto saxophone,Woodwinds,candidate_unresearched,False,False
+instrument.tenor-saxophone,Tenor saxophone,Woodwinds,candidate_unresearched,False,False
+instrument.baritone-saxophone,Baritone saxophone,Woodwinds,candidate_unresearched,False,False
+instrument.recorder,Recorder,Woodwinds,candidate_unresearched,False,False
+instrument.shakuhachi,Shakuhachi,Woodwinds,candidate_unresearched,False,False
+instrument.ryuteki,Ryuteki,Woodwinds,candidate_unresearched,False,False
+instrument.hichiriki,Hichiriki,Woodwinds,candidate_unresearched,False,False
+instrument.trumpet,Trumpet,Brass,candidate_unresearched,False,False
+instrument.flugelhorn,Flugelhorn,Brass,candidate_unresearched,False,False
+instrument.french-horn,French horn,Brass,candidate_unresearched,False,False
+instrument.trombone,Trombone,Brass,candidate_unresearched,False,False
+instrument.bass-trombone,Bass trombone,Brass,candidate_unresearched,False,False
+instrument.euphonium,Euphonium,Brass,candidate_unresearched,False,False
+instrument.tuba,Tuba,Brass,candidate_unresearched,False,False
+instrument.muted-trumpet,Muted trumpet,Brass,candidate_unresearched,False,False
+instrument.brass-ensemble,Brass ensemble,Brass,candidate_unresearched,False,False
+instrument.marimba,Marimba,Tuned percussion,candidate_unresearched,False,False
+instrument.vibraphone,Vibraphone,Tuned percussion,candidate_unresearched,False,False
+instrument.xylophone,Xylophone,Tuned percussion,candidate_unresearched,False,False
+instrument.glockenspiel,Glockenspiel,Tuned percussion,candidate_unresearched,False,False
+instrument.tubular-bells,Tubular bells,Tuned percussion,candidate_unresearched,False,False
+instrument.steelpan,Steelpan,Tuned percussion,candidate_unresearched,False,False
+instrument.kalimba,Kalimba,Tuned percussion,candidate_unresearched,False,False
+instrument.handpan,Handpan,Tuned percussion,candidate_unresearched,False,False
+instrument.timpani,Timpani,Tuned percussion,candidate_unresearched,False,False
+instrument.tuned-gong,Tuned gong,Tuned percussion,candidate_unresearched,False,False
+instrument.lead-vocal-guide,Lead vocal guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.backing-vocal-guide,Backing vocal guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.countermelody-vocal-guide,Countermelody vocal guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.choir-soprano-guide,Choir soprano guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.choir-alto-guide,Choir alto guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.choir-tenor-guide,Choir tenor guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.choir-bass-guide,Choir bass guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.vocal-chop-trigger-guide,Vocal-chop trigger guide,Vocal and custom guides,candidate_unresearched,False,False
+instrument.custom-monophonic-instrument,Custom monophonic instrument,Vocal and custom guides,candidate_unresearched,False,False
+instrument.custom-polyphonic-instrument,Custom polyphonic instrument,Vocal and custom guides,candidate_unresearched,False,False

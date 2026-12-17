@@ -1,0 +1,307 @@
+id,name,navigation_group,state,generation_enabled,initial_review_cohort
+style.ambient,Ambient,Ambient and downtempo,candidate_unresearched,False,True
+style.dark-ambient,Dark ambient,Ambient and downtempo,candidate_unresearched,False,False
+style.drone,Drone,Ambient and downtempo,candidate_unresearched,False,False
+style.space-ambient,Space ambient,Ambient and downtempo,candidate_unresearched,False,False
+style.isolationist-ambient,Isolationist ambient,Ambient and downtempo,candidate_unresearched,False,False
+style.chillout,Chillout,Ambient and downtempo,candidate_unresearched,False,False
+style.downtempo,Downtempo,Ambient and downtempo,candidate_unresearched,False,True
+style.trip-hop,Trip-hop,Ambient and downtempo,candidate_unresearched,False,True
+style.illbient,Illbient,Ambient and downtempo,candidate_unresearched,False,False
+style.psybient,Psybient,Ambient and downtempo,candidate_unresearched,False,False
+style.ambient-dub,Ambient dub,Ambient and downtempo,candidate_unresearched,False,False
+style.dub-techno,Dub techno,Ambient and downtempo,candidate_unresearched,False,False
+style.lounge,Lounge,Ambient and downtempo,candidate_unresearched,False,False
+style.balearic-beat,Balearic beat,Ambient and downtempo,candidate_unresearched,False,False
+style.chillwave,Chillwave,Ambient and downtempo,candidate_unresearched,False,False
+style.vaporwave,Vaporwave,Ambient and downtempo,candidate_unresearched,False,False
+style.mallsoft,Mallsoft,Ambient and downtempo,candidate_unresearched,False,False
+style.dreampunk,Dreampunk,Ambient and downtempo,candidate_unresearched,False,False
+style.house,House,House,candidate_unresearched,False,True
+style.deep-house,Deep house,House,candidate_unresearched,False,True
+style.soulful-house,Soulful house,House,candidate_unresearched,False,False
+style.chicago-house,Chicago house,House,candidate_unresearched,False,False
+style.acid-house,Acid house,House,candidate_unresearched,False,False
+style.french-house,French house,House,candidate_unresearched,False,False
+style.disco-house,Disco house,House,candidate_unresearched,False,False
+style.funky-house,Funky house,House,candidate_unresearched,False,False
+style.progressive-house,Progressive house,House,candidate_unresearched,False,False
+style.tech-house,Tech house,House,candidate_unresearched,False,False
+style.minimal-house,Minimal house,House,candidate_unresearched,False,False
+style.microhouse,Microhouse,House,candidate_unresearched,False,False
+style.afro-house,Afro house,House,candidate_unresearched,False,False
+style.organic-house,Organic house,House,candidate_unresearched,False,False
+style.future-house,Future house,House,candidate_unresearched,False,False
+style.electro-house,Electro house,House,candidate_unresearched,False,False
+style.ghetto-house,Ghetto house,House,candidate_unresearched,False,False
+style.lo-fi-house,Lo-fi house,House,candidate_unresearched,False,False
+style.techno,Techno,Techno,candidate_unresearched,False,False
+style.detroit-techno,Detroit techno,Techno,candidate_unresearched,False,False
+style.minimal-techno,Minimal techno,Techno,candidate_unresearched,False,False
+style.dub-oriented-techno,Dub-oriented techno,Techno,candidate_unresearched,False,False
+style.industrial-techno,Industrial techno,Techno,candidate_unresearched,False,False
+style.acid-techno,Acid techno,Techno,candidate_unresearched,False,False
+style.hard-techno,Hard techno,Techno,candidate_unresearched,False,False
+style.hypnotic-techno,Hypnotic techno,Techno,candidate_unresearched,False,False
+style.melodic-techno,Melodic techno,Techno,candidate_unresearched,False,False
+style.schranz,Schranz,Techno,candidate_unresearched,False,False
+style.electro,Electro,Techno,candidate_unresearched,False,False
+style.electroclash,Electroclash,Techno,candidate_unresearched,False,False
+style.ebm,EBM,Techno,candidate_unresearched,False,False
+style.new-beat,New beat,Techno,candidate_unresearched,False,False
+style.techno-bass,Techno bass,Techno,candidate_unresearched,False,False
+style.trance,Trance,Trance,candidate_unresearched,False,False
+style.progressive-trance,Progressive trance,Trance,candidate_unresearched,False,False
+style.uplifting-trance,Uplifting trance,Trance,candidate_unresearched,False,False
+style.psytrance,Psytrance,Trance,candidate_unresearched,False,False
+style.goa-trance,Goa trance,Trance,candidate_unresearched,False,False
+style.dark-psytrance,Dark psytrance,Trance,candidate_unresearched,False,False
+style.forest-psytrance,Forest psytrance,Trance,candidate_unresearched,False,False
+style.full-on-psytrance,Full-on psytrance,Trance,candidate_unresearched,False,False
+style.hard-trance,Hard trance,Trance,candidate_unresearched,False,False
+style.tech-trance,Tech trance,Trance,candidate_unresearched,False,False
+style.breakbeat,Breakbeat,Breaks and bass,candidate_unresearched,False,False
+style.big-beat,Big beat,Breaks and bass,candidate_unresearched,False,False
+style.progressive-breaks,Progressive breaks,Breaks and bass,candidate_unresearched,False,False
+style.nu-skool-breaks,Nu skool breaks,Breaks and bass,candidate_unresearched,False,False
+style.uk-garage,UK garage,Breaks and bass,candidate_unresearched,False,True
+style.2-step-garage,2-step garage,Breaks and bass,candidate_unresearched,False,False
+style.speed-garage,Speed garage,Breaks and bass,candidate_unresearched,False,False
+style.bassline,Bassline,Breaks and bass,candidate_unresearched,False,False
+style.future-garage,Future garage,Breaks and bass,candidate_unresearched,False,True
+style.dubstep,Dubstep,Breaks and bass,candidate_unresearched,False,False
+style.post-dubstep,Post-dubstep,Breaks and bass,candidate_unresearched,False,False
+style.brostep,Brostep,Breaks and bass,candidate_unresearched,False,False
+style.riddim-dubstep,Riddim dubstep,Breaks and bass,candidate_unresearched,False,False
+style.uk-bass,UK bass,Breaks and bass,candidate_unresearched,False,False
+style.footwork,Footwork,Breaks and bass,candidate_unresearched,False,False
+style.juke,Juke,Breaks and bass,candidate_unresearched,False,False
+style.jersey-club,Jersey club,Breaks and bass,candidate_unresearched,False,False
+style.baltimore-club,Baltimore club,Breaks and bass,candidate_unresearched,False,False
+style.miami-bass,Miami bass,Breaks and bass,candidate_unresearched,False,False
+style.breakcore,Breakcore,Breaks and bass,candidate_unresearched,False,True
+style.idm,IDM,Breaks and bass,candidate_unresearched,False,True
+style.glitch,Glitch,Breaks and bass,candidate_unresearched,False,False
+style.glitch-hop,Glitch hop,Breaks and bass,candidate_unresearched,False,False
+style.wonky,Wonky,Breaks and bass,candidate_unresearched,False,False
+style.drum-and-bass,Drum and bass,Drum and bass,candidate_unresearched,False,True
+style.jungle,Jungle,Drum and bass,candidate_unresearched,False,False
+style.ragga-jungle,Ragga jungle,Drum and bass,candidate_unresearched,False,False
+style.liquid-drum-and-bass,Liquid drum and bass,Drum and bass,candidate_unresearched,False,False
+style.atmospheric-drum-and-bass,Atmospheric drum and bass,Drum and bass,candidate_unresearched,False,False
+style.intelligent-drum-and-bass,Intelligent drum and bass,Drum and bass,candidate_unresearched,False,False
+style.neurofunk,Neurofunk,Drum and bass,candidate_unresearched,False,False
+style.techstep,Techstep,Drum and bass,candidate_unresearched,False,False
+style.darkstep,Darkstep,Drum and bass,candidate_unresearched,False,False
+style.jump-up,Jump-up,Drum and bass,candidate_unresearched,False,False
+style.drumfunk,Drumfunk,Drum and bass,candidate_unresearched,False,False
+style.minimal-drum-and-bass,Minimal drum and bass,Drum and bass,candidate_unresearched,False,False
+style.halftime-drum-and-bass,Halftime drum and bass,Drum and bass,candidate_unresearched,False,False
+style.crossbreed,Crossbreed,Drum and bass,candidate_unresearched,False,False
+style.synth-pop,Synth-pop,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.electropop,Electropop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.indietronica,Indietronica,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.dark-pop,Dark pop,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.dream-pop,Dream pop,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.coldwave,Coldwave,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.darkwave,Darkwave,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.synthwave,Synthwave,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.retrowave,Retrowave,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.darksynth,Darksynth,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.witch-house,Witch house,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.industrial-pop,Industrial pop,Electronic pop and dark electronics,candidate_unresearched,False,True
+style.futurepop,Futurepop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.minimal-wave,Minimal wave,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.new-wave,New wave,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.hyperpop,Hyperpop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.art-pop,Art pop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.experimental-pop,Experimental pop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.glitch-pop,Glitch pop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.alternative-pop,Alternative pop,Electronic pop and dark electronics,candidate_unresearched,False,False
+style.hip-hop,Hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.boom-bap,Boom bap,Hip-hop and R&B,candidate_unresearched,False,False
+style.jazz-rap,Jazz rap,Hip-hop and R&B,candidate_unresearched,False,False
+style.lo-fi-hip-hop,Lo-fi hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.instrumental-hip-hop,Instrumental hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.alternative-hip-hop,Alternative hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.abstract-hip-hop,Abstract hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.experimental-hip-hop,Experimental hip-hop,Hip-hop and R&B,candidate_unresearched,False,False
+style.trip-hop-rap-fusion,Trip-hop rap fusion,Hip-hop and R&B,candidate_unresearched,False,False
+style.trap,Trap,Hip-hop and R&B,candidate_unresearched,False,False
+style.drill,Drill,Hip-hop and R&B,candidate_unresearched,False,False
+style.uk-drill,UK drill,Hip-hop and R&B,candidate_unresearched,False,False
+style.cloud-rap,Cloud rap,Hip-hop and R&B,candidate_unresearched,False,False
+style.phonk,Phonk,Hip-hop and R&B,candidate_unresearched,False,False
+style.alternative-r-b,Alternative R&B,Hip-hop and R&B,candidate_unresearched,False,True
+style.contemporary-r-b,Contemporary R&B,Hip-hop and R&B,candidate_unresearched,False,False
+style.neo-soul,Neo soul,Hip-hop and R&B,candidate_unresearched,False,False
+style.new-jack-swing,New jack swing,Hip-hop and R&B,candidate_unresearched,False,False
+style.rock,Rock,Rock and alternative,candidate_unresearched,False,False
+style.alternative-rock,Alternative rock,Rock and alternative,candidate_unresearched,False,False
+style.indie-rock,Indie rock,Rock and alternative,candidate_unresearched,False,False
+style.art-rock,Art rock,Rock and alternative,candidate_unresearched,False,False
+style.progressive-rock,Progressive rock,Rock and alternative,candidate_unresearched,False,False
+style.math-rock,Math rock,Rock and alternative,candidate_unresearched,False,True
+style.post-rock,Post-rock,Rock and alternative,candidate_unresearched,False,True
+style.shoegaze,Shoegaze,Rock and alternative,candidate_unresearched,False,False
+style.noise-rock,Noise rock,Rock and alternative,candidate_unresearched,False,False
+style.experimental-rock,Experimental rock,Rock and alternative,candidate_unresearched,False,False
+style.psychedelic-rock,Psychedelic rock,Rock and alternative,candidate_unresearched,False,False
+style.space-rock,Space rock,Rock and alternative,candidate_unresearched,False,False
+style.krautrock,Krautrock,Rock and alternative,candidate_unresearched,False,False
+style.garage-rock,Garage rock,Rock and alternative,candidate_unresearched,False,False
+style.surf-rock,Surf rock,Rock and alternative,candidate_unresearched,False,False
+style.jangle-pop,Jangle pop,Rock and alternative,candidate_unresearched,False,False
+style.britpop,Britpop,Rock and alternative,candidate_unresearched,False,False
+style.gothic-rock,Gothic rock,Rock and alternative,candidate_unresearched,False,False
+style.post-punk,Post-punk,Rock and alternative,candidate_unresearched,False,False
+style.no-wave,No wave,Rock and alternative,candidate_unresearched,False,False
+style.grunge,Grunge,Rock and alternative,candidate_unresearched,False,False
+style.emo,Emo,Rock and alternative,candidate_unresearched,False,False
+style.midwest-emo,Midwest emo,Rock and alternative,candidate_unresearched,False,False
+style.slowcore,Slowcore,Rock and alternative,candidate_unresearched,False,False
+style.sadcore,Sadcore,Rock and alternative,candidate_unresearched,False,False
+style.heavy-metal,Heavy metal,Metal,candidate_unresearched,False,False
+style.progressive-metal,Progressive metal,Metal,candidate_unresearched,False,True
+style.djent,Djent,Metal,candidate_unresearched,False,False
+style.technical-metal,Technical metal,Metal,candidate_unresearched,False,False
+style.mathcore,Mathcore,Metal,candidate_unresearched,False,False
+style.metalcore,Metalcore,Metal,candidate_unresearched,False,False
+style.deathcore,Deathcore,Metal,candidate_unresearched,False,False
+style.death-metal,Death metal,Metal,candidate_unresearched,False,False
+style.technical-death-metal,Technical death metal,Metal,candidate_unresearched,False,False
+style.melodic-death-metal,Melodic death metal,Metal,candidate_unresearched,False,False
+style.black-metal,Black metal,Metal,candidate_unresearched,False,False
+style.atmospheric-black-metal,Atmospheric black metal,Metal,candidate_unresearched,False,False
+style.blackgaze,Blackgaze,Metal,candidate_unresearched,False,False
+style.post-metal,Post-metal,Metal,candidate_unresearched,False,False
+style.doom-metal,Doom metal,Metal,candidate_unresearched,False,False
+style.funeral-doom,Funeral doom,Metal,candidate_unresearched,False,False
+style.sludge-metal,Sludge metal,Metal,candidate_unresearched,False,False
+style.stoner-metal,Stoner metal,Metal,candidate_unresearched,False,False
+style.thrash-metal,Thrash metal,Metal,candidate_unresearched,False,False
+style.groove-metal,Groove metal,Metal,candidate_unresearched,False,False
+style.industrial-metal,Industrial metal,Metal,candidate_unresearched,False,False
+style.symphonic-metal,Symphonic metal,Metal,candidate_unresearched,False,False
+style.power-metal,Power metal,Metal,candidate_unresearched,False,False
+style.avant-garde-metal,Avant-garde metal,Metal,candidate_unresearched,False,False
+style.punk-rock,Punk rock,Punk and hardcore,candidate_unresearched,False,False
+style.hardcore-punk,Hardcore punk,Punk and hardcore,candidate_unresearched,False,False
+style.post-hardcore,Post-hardcore,Punk and hardcore,candidate_unresearched,False,True
+style.melodic-hardcore,Melodic hardcore,Punk and hardcore,candidate_unresearched,False,False
+style.screamo,Screamo,Punk and hardcore,candidate_unresearched,False,False
+style.emocore,Emocore,Punk and hardcore,candidate_unresearched,False,False
+style.pop-punk,Pop punk,Punk and hardcore,candidate_unresearched,False,False
+style.skate-punk,Skate punk,Punk and hardcore,candidate_unresearched,False,False
+style.street-punk,Street punk,Punk and hardcore,candidate_unresearched,False,False
+style.crust-punk,Crust punk,Punk and hardcore,candidate_unresearched,False,False
+style.d-beat,D-beat,Punk and hardcore,candidate_unresearched,False,False
+style.powerviolence,Powerviolence,Punk and hardcore,candidate_unresearched,False,False
+style.grindcore,Grindcore,Punk and hardcore,candidate_unresearched,False,False
+style.noise-punk,Noise punk,Punk and hardcore,candidate_unresearched,False,False
+style.jazz,Jazz,Jazz,candidate_unresearched,False,False
+style.swing,Swing,Jazz,candidate_unresearched,False,False
+style.bebop,Bebop,Jazz,candidate_unresearched,False,False
+style.hard-bop,Hard bop,Jazz,candidate_unresearched,False,False
+style.cool-jazz,Cool jazz,Jazz,candidate_unresearched,False,False
+style.modal-jazz,Modal jazz,Jazz,candidate_unresearched,False,False
+style.post-bop,Post-bop,Jazz,candidate_unresearched,False,False
+style.free-jazz,Free jazz,Jazz,candidate_unresearched,False,False
+style.avant-garde-jazz,Avant-garde jazz,Jazz,candidate_unresearched,False,False
+style.jazz-fusion,Jazz fusion,Jazz,candidate_unresearched,False,False
+style.jazz-funk,Jazz-funk,Jazz,candidate_unresearched,False,False
+style.soul-jazz,Soul jazz,Jazz,candidate_unresearched,False,False
+style.nu-jazz,Nu jazz,Jazz,candidate_unresearched,False,False
+style.acid-jazz,Acid jazz,Jazz,candidate_unresearched,False,False
+style.latin-jazz,Latin jazz,Jazz,candidate_unresearched,False,False
+style.chamber-jazz,Chamber jazz,Jazz,candidate_unresearched,False,False
+style.gypsy-jazz,Gypsy jazz,Jazz,candidate_unresearched,False,False
+style.third-stream,Third stream,Jazz,candidate_unresearched,False,False
+style.blues,Blues,Blues soul and funk,candidate_unresearched,False,False
+style.delta-blues,Delta blues,Blues soul and funk,candidate_unresearched,False,False
+style.chicago-blues,Chicago blues,Blues soul and funk,candidate_unresearched,False,False
+style.electric-blues,Electric blues,Blues soul and funk,candidate_unresearched,False,False
+style.country-blues,Country blues,Blues soul and funk,candidate_unresearched,False,False
+style.piedmont-blues,Piedmont blues,Blues soul and funk,candidate_unresearched,False,False
+style.blues-rock,Blues rock,Blues soul and funk,candidate_unresearched,False,False
+style.soul,Soul,Blues soul and funk,candidate_unresearched,False,False
+style.southern-soul,Southern soul,Blues soul and funk,candidate_unresearched,False,False
+style.psychedelic-soul,Psychedelic soul,Blues soul and funk,candidate_unresearched,False,False
+style.funk,Funk,Blues soul and funk,candidate_unresearched,False,False
+style.p-funk,P-funk,Blues soul and funk,candidate_unresearched,False,False
+style.disco,Disco,Blues soul and funk,candidate_unresearched,False,False
+style.boogie,Boogie,Blues soul and funk,candidate_unresearched,False,False
+style.folk,Folk,Folk and country,candidate_unresearched,False,False
+style.contemporary-folk,Contemporary folk,Folk and country,candidate_unresearched,False,False
+style.indie-folk,Indie folk,Folk and country,candidate_unresearched,False,False
+style.folk-rock,Folk rock,Folk and country,candidate_unresearched,False,False
+style.psychedelic-folk,Psychedelic folk,Folk and country,candidate_unresearched,False,False
+style.chamber-folk,Chamber folk,Folk and country,candidate_unresearched,False,False
+style.americana,Americana,Folk and country,candidate_unresearched,False,False
+style.bluegrass,Bluegrass,Folk and country,candidate_unresearched,False,False
+style.progressive-bluegrass,Progressive bluegrass,Folk and country,candidate_unresearched,False,False
+style.country,Country,Folk and country,candidate_unresearched,False,False
+style.alternative-country,Alternative country,Folk and country,candidate_unresearched,False,False
+style.outlaw-country,Outlaw country,Folk and country,candidate_unresearched,False,False
+style.honky-tonk,Honky-tonk,Folk and country,candidate_unresearched,False,False
+style.western-swing,Western swing,Folk and country,candidate_unresearched,False,False
+style.country-rock,Country rock,Folk and country,candidate_unresearched,False,False
+style.celtic-folk,Celtic folk,Folk and country,candidate_unresearched,False,False
+style.baroque-inspired,Baroque-inspired,Concert composition and scoring,candidate_unresearched,False,False
+style.classical-era-inspired,Classical-era-inspired,Concert composition and scoring,candidate_unresearched,False,False
+style.romantic-inspired,Romantic-inspired,Concert composition and scoring,candidate_unresearched,False,False
+style.impressionist-inspired,Impressionist-inspired,Concert composition and scoring,candidate_unresearched,False,False
+style.minimalist-concert-music,Minimalist concert music,Concert composition and scoring,candidate_unresearched,False,False
+style.postminimalist,Postminimalist,Concert composition and scoring,candidate_unresearched,False,False
+style.contemporary-chamber,Contemporary chamber,Concert composition and scoring,candidate_unresearched,False,False
+style.string-quartet-writing,String quartet writing,Concert composition and scoring,candidate_unresearched,False,False
+style.solo-piano-composition,Solo piano composition,Concert composition and scoring,candidate_unresearched,False,False
+style.electroacoustic,Electroacoustic,Concert composition and scoring,candidate_unresearched,False,False
+style.musique-concrete,Musique concrete,Concert composition and scoring,candidate_unresearched,False,False
+style.spectral-inspired-composition,Spectral-inspired composition,Concert composition and scoring,candidate_unresearched,False,False
+style.serial-technique-study,Serial technique study,Concert composition and scoring,candidate_unresearched,False,False
+style.aleatoric-composition,Aleatoric composition,Concert composition and scoring,candidate_unresearched,False,False
+style.cinematic-underscore,Cinematic underscore,Concert composition and scoring,candidate_unresearched,False,False
+style.ambient-score,Ambient score,Concert composition and scoring,candidate_unresearched,False,False
+style.hybrid-orchestral-score,Hybrid orchestral score,Concert composition and scoring,candidate_unresearched,False,False
+style.game-score-loop-composition,Game-score loop composition,Concert composition and scoring,candidate_unresearched,False,False
+style.bossa-nova,Bossa nova,Latin and Caribbean,candidate_unresearched,False,False
+style.samba,Samba,Latin and Caribbean,candidate_unresearched,False,False
+style.samba-jazz,Samba-jazz,Latin and Caribbean,candidate_unresearched,False,False
+style.choro,Choro,Latin and Caribbean,candidate_unresearched,False,False
+style.salsa,Salsa,Latin and Caribbean,candidate_unresearched,False,False
+style.son-cubano,Son cubano,Latin and Caribbean,candidate_unresearched,False,False
+style.mambo,Mambo,Latin and Caribbean,candidate_unresearched,False,False
+style.cha-cha-cha,Cha-cha-cha,Latin and Caribbean,candidate_unresearched,False,False
+style.bolero,Bolero,Latin and Caribbean,candidate_unresearched,False,False
+style.tango,Tango,Latin and Caribbean,candidate_unresearched,False,False
+style.nuevo-tango,Nuevo tango,Latin and Caribbean,candidate_unresearched,False,False
+style.cumbia,Cumbia,Latin and Caribbean,candidate_unresearched,False,False
+style.bachata,Bachata,Latin and Caribbean,candidate_unresearched,False,False
+style.merengue,Merengue,Latin and Caribbean,candidate_unresearched,False,False
+style.reggaeton,Reggaeton,Latin and Caribbean,candidate_unresearched,False,False
+style.dembow,Dembow,Latin and Caribbean,candidate_unresearched,False,False
+style.dub,Dub,Latin and Caribbean,candidate_unresearched,False,False
+style.reggae,Reggae,Latin and Caribbean,candidate_unresearched,False,False
+style.roots-reggae,Roots reggae,Latin and Caribbean,candidate_unresearched,False,False
+style.ska,Ska,Latin and Caribbean,candidate_unresearched,False,False
+style.rocksteady,Rocksteady,Latin and Caribbean,candidate_unresearched,False,False
+style.dancehall,Dancehall,Latin and Caribbean,candidate_unresearched,False,False
+style.soca,Soca,Latin and Caribbean,candidate_unresearched,False,False
+style.calypso,Calypso,Latin and Caribbean,candidate_unresearched,False,False
+style.gagaku,Gagaku,Tradition-specific research candidates,candidate_unresearched,False,False
+style.shakuhachi-solo-tradition,Shakuhachi solo tradition,Tradition-specific research candidates,candidate_unresearched,False,False
+style.pansori,Pansori,Tradition-specific research candidates,candidate_unresearched,False,False
+style.gamelan,Gamelan,Tradition-specific research candidates,candidate_unresearched,False,False
+style.qawwali,Qawwali,Tradition-specific research candidates,candidate_unresearched,False,False
+style.hindustani-instrumental-tradition,Hindustani instrumental tradition,Tradition-specific research candidates,candidate_unresearched,False,False
+style.carnatic-instrumental-tradition,Carnatic instrumental tradition,Tradition-specific research candidates,candidate_unresearched,False,False
+style.flamenco,Flamenco,Tradition-specific research candidates,candidate_unresearched,False,False
+style.fado,Fado,Tradition-specific research candidates,candidate_unresearched,False,False
+style.gnawa,Gnawa,Tradition-specific research candidates,candidate_unresearched,False,False
+style.highlife,Highlife,Tradition-specific research candidates,candidate_unresearched,False,False
+style.afrobeat,Afrobeat,Tradition-specific research candidates,candidate_unresearched,False,False
+style.juju,Juju,Tradition-specific research candidates,candidate_unresearched,False,False
+style.taarab,Taarab,Tradition-specific research candidates,candidate_unresearched,False,False
+style.klezmer,Klezmer,Tradition-specific research candidates,candidate_unresearched,False,False
+style.balkan-brass,Balkan brass,Tradition-specific research candidates,candidate_unresearched,False,False

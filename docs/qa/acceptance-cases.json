@@ -1,0 +1,194 @@
+[
+  {
+    "id": "AC-F01",
+    "feature": "F01",
+    "name": "Prompt compilation",
+    "procedure": "Parse canonical exact directives and full reference interpretation; diagnose contradictory tempo, unknown directive and roster conflict.",
+    "expected": "Exact values preserved; unsupported wording visible; no implicit parts.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F02",
+    "feature": "F02",
+    "name": "Meter and tempo",
+    "procedure": "Expand eight alternating 7/8 and 11/16 measures; normalize 80 dotted-quarter BPM; test nested tuplets and invalid groups.",
+    "expected": "25 quarter units; quarter BPM 120; no silent rounding in native score.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F03",
+    "feature": "F03",
+    "name": "Harmony",
+    "procedure": "Generate partial chord sequence with locked top voice and varied harmonic rhythm.",
+    "expected": "All chord/voice locks hold; impossible constraints produce diagnostics.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F04",
+    "feature": "F04",
+    "name": "Rhythm",
+    "procedure": "Regenerate hats around locked kick/bass anchors and locked rest masks.",
+    "expected": "Only permitted events change; fills respect selected boundaries.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F05",
+    "feature": "F05",
+    "name": "Exact ensemble",
+    "procedure": "Request three independent pad layers and a single two-hand piano part.",
+    "expected": "Exactly four sound parts and four exported MIDI files.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F06",
+    "feature": "F06",
+    "name": "Whole song",
+    "procedure": "Generate the eight-section form and a separate twelve-part full-song case.",
+    "expected": "Section counts, transitions, recurring themes and roster validated; listening review separate.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F07",
+    "feature": "F07",
+    "name": "Motifs",
+    "procedure": "Repeat locked Hook A three times; request a canon with rational delay.",
+    "expected": "Literal occurrences retain protected pitch/rhythm; delay is exact.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F08",
+    "feature": "F08",
+    "name": "Creative scope",
+    "procedure": "Revise only bridge pad/arp; attempt stale, out-of-scope and locked edits.",
+    "expected": "Unauthorized mutations rejected; accepted baseline unchanged until approval.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F09",
+    "feature": "F09",
+    "name": "Randomization",
+    "procedure": "Run all random modes with locks; regenerate hats; capture Evolve iterations.",
+    "expected": "Locks survive; other-part hashes stable; finite capture replays exactly.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F10",
+    "feature": "F10",
+    "name": "Genre readiness",
+    "procedure": "Search an unresearched label, blend two reviewed profiles by dimension.",
+    "expected": "No fake support claim; exact meter and ensemble remain unchanged.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F11",
+    "feature": "F11",
+    "name": "Theory validity",
+    "procedure": "Request explanation and generation for a knowledge-only concept.",
+    "expected": "Explanation may work; missing executable support is explicit, not fabricated.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F12",
+    "feature": "F12",
+    "name": "Artist influence",
+    "procedure": "Research a specified era from text-only sources and create original examples.",
+    "expected": "No false listening claim; scoped sources and originality limitations recorded.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F13",
+    "feature": "F13",
+    "name": "Workshop packages",
+    "procedure": "Build/install/rollback a behavior pack; inject unsafe paths and changed digest.",
+    "expected": "Valid approved pack persists; malicious or changed package blocked.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F14",
+    "feature": "F14",
+    "name": "Engine development",
+    "procedure": "Build a simple operator in an isolated workspace and attempt unauthorized access.",
+    "expected": "Independent tests and review required; no secrets or live DLL writes.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F15",
+    "feature": "F15",
+    "name": "MIDI preservation",
+    "procedure": "Import melody with sustain/leading silence and text injection payload.",
+    "expected": "Protected notes retained; metadata inert; unsupported expression reported.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F16",
+    "feature": "F16",
+    "name": "Individual export",
+    "procedure": "Export delayed-entry and silent parts with mixed meter and tempo.",
+    "expected": "One Type 0 file per selected part, common origin/end/maps, no combined output.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F17",
+    "feature": "F17",
+    "name": "Playback safety",
+    "procedure": "Seek, loop, stop under sustain and close the editor during playback.",
+    "expected": "No stuck notes or dependence on UI/cloud; host mismatch visible.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F18",
+    "feature": "F18",
+    "name": "Workspace",
+    "procedure": "Complete prompt, revise, audition and per-part export by keyboard.",
+    "expected": "Readable interpreted plan and no 3D-only operation.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F19",
+    "feature": "F19",
+    "name": "Visual truth",
+    "procedure": "Show grouped rings/ribbons; simulate GPU context loss.",
+    "expected": "Scene reflects native events; editing/export survives without graphics.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F20",
+    "feature": "F20",
+    "name": "Provider safety",
+    "procedure": "Use invalid key, refusal, timeout, cancellation and budget exhaustion.",
+    "expected": "No secret exposure or late commit; Local Engine still works.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F21",
+    "feature": "F21",
+    "name": "Offline recall",
+    "procedure": "Save/load with changed library defaults and unavailable provider.",
+    "expected": "Accepted notes/export unchanged; migrations and recovery explicit.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F22",
+    "feature": "F22",
+    "name": "Expression mapping",
+    "procedure": "Export neutral parts, mapped percussion, sustain and unsupported tuning.",
+    "expected": "No default patch commands; unsupported fidelity is disclosed or blocks strict export.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F23",
+    "feature": "F23",
+    "name": "Access/performance",
+    "procedure": "Test reduced motion, DPI, keyboard and four editor instances.",
+    "expected": "Core workflow usable; actual resource measurements recorded.",
+    "status": "not_run_product_unbuilt"
+  },
+  {
+    "id": "AC-F24",
+    "feature": "F24",
+    "name": "Diagnostics",
+    "procedure": "Inject corrupt package, disk-full and companion failure; export support report.",
+    "expected": "Actionable errors, preserved project and no default secret/private-content leakage.",
+    "status": "not_run_product_unbuilt"
+  }
+]

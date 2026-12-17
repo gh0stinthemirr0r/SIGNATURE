@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "surface": "Windows SIGNATURE standalone with embedded WebView2, Release build, 1280 × 900 editor",
+  "method": "Native window inspection and targeted pointer and keyboard interaction",
+  "observed": [
+    "The editor opened an existing accepted revision and rendered the constellation and note activity.",
+    "Plan showed five sections, 36 bars and a duration of 1:05. Selecting Bridge displayed 7/8 and 11/16.",
+    "Creative Studio allowed a keyboard selection of section four and displayed the eight-bar Bridge chord preview.",
+    "Adding a fifth chord made the section custom. Generation displayed version B and left version A available.",
+    "The note comparison reported 32 changed events in one part, zero additions and zero removals.",
+    "Revise & export displayed accepted revision 1. Revision and locking were disabled while the candidate was pending. Export controls remained available.",
+    "Switching back to A disabled candidate acceptance. The test instance was closed without accepting or saving a candidate."
+  ],
+  "not_tested": [
+    "Audible output and musical quality",
+    "Native save and export dialogs",
+    "Complete keyboard, screen reader and DPI coverage",
+    "FL Studio or other DAW interaction",
+    "Live provider calls"
+  ]
+}

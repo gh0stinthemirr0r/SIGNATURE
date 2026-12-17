@@ -1,0 +1,3 @@
+# Only needed for the optional documentation/schema validation utility.
+# This is not the application's dependency lockfile.
+jsonschema==4.26.0

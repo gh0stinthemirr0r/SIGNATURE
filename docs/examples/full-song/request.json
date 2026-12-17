@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "request_id": "req.fullsong.reference",
+  "prompts": {
+    "structure": "[Global]\n[Tempo: 112 BPM; beat=quarter]\n[Tonal center: D Dorian]\n\n[Intro — 4 bars — 7/8 grouped 2+2+3]\n[Melodic synth bass and pad only]\n[Introduce a bass motif that returns throughout the song]\n\n[Verse 1 — 8 bars]\n[Alternate 7/8 grouped 2+2+3 and 11/16 grouped 3+3+3+2]\n[Repeat that two-bar sequence four times]\n[Kick, snare, closed hats, percussion, sub-bass and arpeggiator enter]\n[Keep melodic bass active beneath sustained harmony]\n\n[Chorus 1 — 8 bars — 4/4]\n[Lead synth introduces Hook A]\n[Open voicings; make Hook A the foreground]\n\n[Verse 2 — 8 bars]\n[Use the same meter sequence as Verse 1]\n[Develop accompaniment without replacing the bass motif]\n\n[Chorus 2 — 8 bars — 4/4]\n[Repeat Hook A with identical pitches and local rhythmic placement]\n[Vary the percussion around it]\n\n[Bridge — 4 bars — 5/4 grouped 3+2]\n[Tempo: 96 BPM; beat=quarter]\n[Lead synth rests; bass and arpeggiator move forward]\n\n[Final Chorus — 8 bars — 4/4]\n[Tempo: 112 BPM; beat=quarter]\n[Preserve Hook A; develop only existing accompaniment]\n\n[Outro — 4 bars — 7/8 grouped 2+2+3]\n[Return to melodic synth bass and pad only]\n[End all notes at the final bar boundary]",
+    "style": "Dark electronic pop with connected extended harmony, interlocking rhythm,\nactive sustained melodic bass and an immediately recognizable recurring hook.\nCreate exactly these separate parts: kick, snare, closed hi-hat, percussion,\nsub-bass, melodic synth bass, synth pad, arpeggiator and lead synth.\nKeep sub-bass and melodic bass complementary. The pad sustains harmonic support;\nthe arpeggiator answers rather than competes with the lead. Develop percussion\nbetween sections. Actual synth tones will be assigned after MIDI export.",
+    "exclude": "Guitar, orchestral instruments, vocal parts, unrequested parts, additional sections, unrequested tempo changes, replacement of specified meters, changes to protected melodies."
+  },
+  "options": {
+    "roster_policy": "exact",
+    "allow_cloud": false,
+    "seed": "48219",
+    "max_candidates": 2
+  },
+  "export": {
+    "mode": "individual_only",
+    "format": "smf_type_0"
+  }
+}

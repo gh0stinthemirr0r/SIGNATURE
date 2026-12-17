@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-17T18:45:56.313418+00:00",
+  "finished_utc": "2026-12-17T18:47:32.807126+00:00",
+  "checks": [
+    {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "build",
+        "-C",
+        "Release",
+        "--output-on-failure"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 8.698
+    },
+    {
+      "command": [
+        "python",
+        "tests/acceptance.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 17.035
+    },
+    {
+      "command": [
+        "python",
+        "tests/harmony.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 12.194
+    },
+    {
+      "command": [
+        "python",
+        "tests/studio.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 9.43
+    },
+    {
+      "command": [
+        "node",
+        "tests/studio.mjs"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.323
+    },
+    {
+      "command": [
+        "node",
+        "tests/exploration.mjs"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.293
+    },
+    {
+      "command": [
+        "node",
+        "tests/workspace.mjs"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.279
+    },
+    {
+      "command": [
+        "node",
+        "tests/structure.mjs"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 24.113
+    },
+    {
+      "command": [
+        "node",
+        "tests/keys.mjs"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 0.271
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "--prefix",
+        "ui",
+        "run",
+        "check"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 13.175
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--locked"
+      ],
+      "cwd": "services/workshop",
+      "exit_code": 0,
+      "seconds": 0.925
+    },
+    {
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "cwd": "services/workshop",
+      "exit_code": 0,
+      "seconds": 4.771
+    },
+    {
+      "command": [
+        "python",
+        "tools/collect-notices.py",
+        "--check"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 2.721
+    },
+    {
+      "command": [
+        "python",
+        "docs/tools/validate_docs.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "seconds": 1.664
+    }
+  ],
+  "artifacts_sha256": {
+    "build/Signature_artefacts/Release/Standalone/SIGNATURE.exe": "0dcd3accabbb3a25f520fe20397385ee5ee146a4da90e694b89b6d059fb61401",
+    "build/Signature_artefacts/Release/VST3/SIGNATURE.vst3/Contents/x86_64-win/SIGNATURE.vst3": "647c066585b7b41a0b16ca13bf33ee4a7caec088ad8079b69bc1402537ca9889",
+    "build/Signature_artefacts/Release/Standalone/signature-workshop.exe": "24da7ff13ef79f91ca0063a04c77be96b439076ecb5fa484bcc1e2a0847b7ed2",
+    "build/Signature_artefacts/Release/VST3/SIGNATURE.vst3/Contents/x86_64-win/signature-workshop.exe": "24da7ff13ef79f91ca0063a04c77be96b439076ecb5fa484bcc1e2a0847b7ed2",
+    "build/signature_cli_artefacts/Release/signature_cli.exe": "6503d11770f219d0a1aec8037e654af69221d4dc534d2ddd02ea876a715517a3"
+  },
+  "not_verified": [
+    "FL Studio compatibility",
+    "live API behavior",
+    "listening quality",
+    "UI interaction/accessibility",
+    "release security/licensing"
+  ]
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "P00",
+    "title": "Feasibility, decisions and host proof",
+    "path": "phases/P00-feasibility.md",
+    "depends_on": [],
+    "features": [
+      "F17",
+      "F18",
+      "F20",
+      "F24"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P01",
+    "title": "Exact kernel, project snapshots and individual export",
+    "path": "phases/P01-kernel-export.md",
+    "depends_on": [
+      "P00"
+    ],
+    "features": [
+      "F02",
+      "F16",
+      "F21",
+      "F09"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P02",
+    "title": "Three-field workspace and exact ensemble",
+    "path": "phases/P02-prompt-workspace.md",
+    "depends_on": [
+      "P01"
+    ],
+    "features": [
+      "F01",
+      "F05",
+      "F17",
+      "F18",
+      "F23"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P03",
+    "title": "Instrument-aware whole-song composition",
+    "path": "phases/P03-arrangement.md",
+    "depends_on": [
+      "P02"
+    ],
+    "features": [
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F22"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P04",
+    "title": "OpenAI-assisted composition and creative revision",
+    "path": "phases/P04-creative-ai.md",
+    "depends_on": [
+      "P03"
+    ],
+    "features": [
+      "F08",
+      "F20",
+      "F01",
+      "F21"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P05",
+    "title": "Deep theory, advanced timing, imports and libraries",
+    "path": "phases/P05-libraries.md",
+    "depends_on": [
+      "P04"
+    ],
+    "features": [
+      "F02",
+      "F09",
+      "F10",
+      "F11",
+      "F15",
+      "F22"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P06",
+    "title": "Research-backed Workshop and persistent packs",
+    "path": "phases/P06-workshop-packs.md",
+    "depends_on": [
+      "P05"
+    ],
+    "features": [
+      "F12",
+      "F13",
+      "F11",
+      "F10"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P07",
+    "title": "Cerebral visualization and polished interaction",
+    "path": "phases/P07-immersive-ui.md",
+    "depends_on": [
+      "P04"
+    ],
+    "features": [
+      "F19",
+      "F18",
+      "F23"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P08",
+    "title": "Controlled natural-language engine development",
+    "path": "phases/P08-engine-evolution.md",
+    "depends_on": [
+      "P06"
+    ],
+    "features": [
+      "F14",
+      "F24"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P09",
+    "title": "Hardening, compatibility and release readiness",
+    "path": "phases/P09-release.md",
+    "depends_on": [
+      "P05",
+      "P06",
+      "P07",
+      "P08"
+    ],
+    "features": [
+      "F16",
+      "F17",
+      "F20",
+      "F21",
+      "F23",
+      "F24"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "P10",
+    "title": "Deferred ecosystem expansion",
+    "path": "phases/P10-expansion.md",
+    "depends_on": [
+      "P09"
+    ],
+    "features": [
+      "F20",
+      "F22",
+      "F19"
+    ],
+    "status": "planned"
+  }
+]

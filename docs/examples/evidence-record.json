@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "id": "evidence.fixture.duration",
+  "claim": "Eight alternating 7/8 and 11/16 measures total 25 quarter-note units.",
+  "classification": "measured",
+  "source_ids": [],
+  "method": "Exact rational arithmetic over the authored fixture.",
+  "limitations": "Arithmetic check only; no audio analysis or musical-quality assessment.",
+  "rights_status": "original",
+  "review_status": "draft"
+}

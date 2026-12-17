@@ -1,0 +1,428 @@
+[
+  {
+    "id": "doc-readme-md",
+    "path": "README.md",
+    "title": "SIGNATURE",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-00-project-overview-md",
+    "path": "00-PROJECT-OVERVIEW.md",
+    "title": "SIGNATURE — project overview",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-01-product-requirements-md",
+    "path": "01-PRODUCT-REQUIREMENTS.md",
+    "title": "Product requirements and scope",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-02-system-architecture-md",
+    "path": "02-SYSTEM-ARCHITECTURE.md",
+    "title": "System architecture and trust boundaries",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-03-domain-model-md",
+    "path": "03-DOMAIN-MODEL.md",
+    "title": "Canonical musical model and semantics",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-04-phased-implementation-plan-md",
+    "path": "04-PHASED-IMPLEMENTATION-PLAN.md",
+    "title": "Phased implementation plan",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-05-repository-and-build-plan-md",
+    "path": "05-REPOSITORY-AND-BUILD-PLAN.md",
+    "title": "Repository, build and deployment plan",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-06-security-privacy-and-rights-md",
+    "path": "06-SECURITY-PRIVACY-AND-RIGHTS.md",
+    "title": "Security, privacy and rights plan",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-07-quality-and-acceptance-md",
+    "path": "07-QUALITY-AND-ACCEPTANCE.md",
+    "title": "Quality strategy and release gates",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-08-risks-and-open-decisions-md",
+    "path": "08-RISKS-AND-OPEN-DECISIONS.md",
+    "title": "Risk register and open decisions",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-09-developer-handoff-md",
+    "path": "09-DEVELOPER-HANDOFF.md",
+    "title": "Developer and coding-agent handoff",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-10-sources-and-evidence-md",
+    "path": "10-SOURCES-AND-EVIDENCE.md",
+    "title": "Sources, evidence and external boundaries",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-11-glossary-md",
+    "path": "11-GLOSSARY.md",
+    "title": "Project glossary",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-agents-md",
+    "path": "AGENTS.md",
+    "title": "SIGNATURE implementation guardrails",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-changelog-md",
+    "path": "CHANGELOG.md",
+    "title": "Change history",
+    "group": "Start here"
+  },
+  {
+    "id": "doc-catalogs-readme-md",
+    "path": "catalogs/README.md",
+    "title": "Catalogs and research backlog",
+    "group": "catalogs"
+  },
+  {
+    "id": "doc-contracts-commands-and-events-md",
+    "path": "contracts/COMMANDS-AND-EVENTS.md",
+    "title": "Command, event and error contracts",
+    "group": "contracts"
+  },
+  {
+    "id": "doc-contracts-readme-md",
+    "path": "contracts/README.md",
+    "title": "Data contracts and interface guide",
+    "group": "contracts"
+  },
+  {
+    "id": "doc-decisions-adr-001-md",
+    "path": "decisions/ADR-001.md",
+    "title": "ADR-001 — Individual MIDI output",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-002-md",
+    "path": "decisions/ADR-002.md",
+    "title": "ADR-002 — Native musical authority",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-003-md",
+    "path": "decisions/ADR-003.md",
+    "title": "ADR-003 — Optional AI with scoped tools",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-004-md",
+    "path": "decisions/ADR-004.md",
+    "title": "ADR-004 — Three-field primary interface",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-005-md",
+    "path": "decisions/ADR-005.md",
+    "title": "ADR-005 — Capability tiers and code review",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-006-md",
+    "path": "decisions/ADR-006.md",
+    "title": "ADR-006 — Embedded Svelte and optional Three.js",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-007-md",
+    "path": "decisions/ADR-007.md",
+    "title": "ADR-007 — Accepted score persistence",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-decisions-adr-008-md",
+    "path": "decisions/ADR-008.md",
+    "title": "ADR-008 — Evidence before catalog claims",
+    "group": "decisions"
+  },
+  {
+    "id": "doc-examples-01-full-song-prompts-md",
+    "path": "examples/01-FULL-SONG-PROMPTS.md",
+    "title": "Reference full-song prompt",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-02-acoustic-ensemble-md",
+    "path": "examples/02-ACOUSTIC-ENSEMBLE.md",
+    "title": "Acoustic ensemble request",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-03-advanced-rhythm-md",
+    "path": "examples/03-ADVANCED-RHYTHM.md",
+    "title": "Advanced-rhythm request",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-04-preserve-imported-melody-md",
+    "path": "examples/04-PRESERVE-IMPORTED-MELODY.md",
+    "title": "Imported-melody arrangement request",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-05-creative-revision-md",
+    "path": "examples/05-CREATIVE-REVISION.md",
+    "title": "Creative revision sequence",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-06-workshop-requests-md",
+    "path": "examples/06-WORKSHOP-REQUESTS.md",
+    "title": "Workshop capability requests",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-capability-pack-research-md",
+    "path": "examples/capability-pack/research.md",
+    "title": "Inert example pack",
+    "group": "examples"
+  },
+  {
+    "id": "doc-examples-export-fixture-readme-md",
+    "path": "examples/export-fixture/README.md",
+    "title": "Individual MIDI export test fixture",
+    "group": "examples"
+  },
+  {
+    "id": "doc-features-f01-prompt-language-md",
+    "path": "features/F01-prompt-language.md",
+    "title": "Structure / Style / Exclude compiler",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f02-meter-tempo-md",
+    "path": "features/F02-meter-tempo.md",
+    "title": "Exact meter, tempo and musical timeline",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f03-harmony-md",
+    "path": "features/F03-harmony.md",
+    "title": "Harmony and voice-leading engine",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f04-rhythm-md",
+    "path": "features/F04-rhythm.md",
+    "title": "Rhythm, groove and percussion engine",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f05-ensemble-md",
+    "path": "features/F05-ensemble.md",
+    "title": "Natural-language instrument roster and ensemble",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f06-song-arrangement-md",
+    "path": "features/F06-song-arrangement.md",
+    "title": "Whole-song form and orchestration",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f07-motifs-md",
+    "path": "features/F07-motifs.md",
+    "title": "Melody, hooks, motifs and counterpoint",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f08-creative-revision-md",
+    "path": "features/F08-creative-revision.md",
+    "title": "Creative AI revision and selective regeneration",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f09-randomization-md",
+    "path": "features/F09-randomization.md",
+    "title": "Controlled randomization and variation",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f10-genre-library-md",
+    "path": "features/F10-genre-library.md",
+    "title": "Genre/style catalog and blending",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f11-theory-library-md",
+    "path": "features/F11-theory-library.md",
+    "title": "Theory knowledge and executable capabilities",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f12-artist-influence-md",
+    "path": "features/F12-artist-influence.md",
+    "title": "Artist-inspired influence profiles",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f13-workshop-authoring-md",
+    "path": "features/F13-workshop-authoring.md",
+    "title": "Workshop research and capability authoring",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f14-workshop-engine-md",
+    "path": "features/F14-workshop-engine.md",
+    "title": "Controlled engine-code evolution",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f15-midi-import-md",
+    "path": "features/F15-midi-import.md",
+    "title": "MIDI import and source preservation",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f16-midi-export-md",
+    "path": "features/F16-midi-export.md",
+    "title": "Individual synchronized MIDI export",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f17-playback-md",
+    "path": "features/F17-playback.md",
+    "title": "Playback, preview and FL host integration",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f18-workspace-md",
+    "path": "features/F18-workspace.md",
+    "title": "Prompt-driven composition workspace",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f19-visualization-md",
+    "path": "features/F19-visualization.md",
+    "title": "Three.js cerebral musical visualization",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f20-ai-provider-md",
+    "path": "features/F20-ai-provider.md",
+    "title": "OpenAI and provider management",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f21-persistence-md",
+    "path": "features/F21-persistence.md",
+    "title": "Project persistence, history and recovery",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f22-expression-md",
+    "path": "features/F22-expression.md",
+    "title": "Instrument mappings and expressive performance",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f23-accessibility-performance-md",
+    "path": "features/F23-accessibility-performance.md",
+    "title": "Accessibility and performance modes",
+    "group": "features"
+  },
+  {
+    "id": "doc-features-f24-diagnostics-md",
+    "path": "features/F24-diagnostics.md",
+    "title": "Diagnostics, observability and support",
+    "group": "features"
+  },
+  {
+    "id": "doc-phases-p00-feasibility-md",
+    "path": "phases/P00-feasibility.md",
+    "title": "P00 — Feasibility, decisions and host proof",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p01-kernel-export-md",
+    "path": "phases/P01-kernel-export.md",
+    "title": "P01 — Exact kernel, project snapshots and individual export",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p02-prompt-workspace-md",
+    "path": "phases/P02-prompt-workspace.md",
+    "title": "P02 — Three-field workspace and exact ensemble",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p03-arrangement-md",
+    "path": "phases/P03-arrangement.md",
+    "title": "P03 — Instrument-aware whole-song composition",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p04-creative-ai-md",
+    "path": "phases/P04-creative-ai.md",
+    "title": "P04 — OpenAI-assisted composition and creative revision",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p05-libraries-md",
+    "path": "phases/P05-libraries.md",
+    "title": "P05 — Deep theory, advanced timing, imports and libraries",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p06-workshop-packs-md",
+    "path": "phases/P06-workshop-packs.md",
+    "title": "P06 — Research-backed Workshop and persistent packs",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p07-immersive-ui-md",
+    "path": "phases/P07-immersive-ui.md",
+    "title": "P07 — Cerebral visualization and polished interaction",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p08-engine-evolution-md",
+    "path": "phases/P08-engine-evolution.md",
+    "title": "P08 — Controlled natural-language engine development",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p09-release-md",
+    "path": "phases/P09-release.md",
+    "title": "P09 — Hardening, compatibility and release readiness",
+    "group": "phases"
+  },
+  {
+    "id": "doc-phases-p10-expansion-md",
+    "path": "phases/P10-expansion.md",
+    "title": "P10 — Deferred ecosystem expansion",
+    "group": "phases"
+  },
+  {
+    "id": "doc-qa-readme-md",
+    "path": "qa/README.md",
+    "title": "Validation and test evidence",
+    "group": "qa"
+  },
+  {
+    "id": "doc-tools-readme-md",
+    "path": "tools/README.md",
+    "title": "Documentation validation utility",
+    "group": "tools"
+  }
+]

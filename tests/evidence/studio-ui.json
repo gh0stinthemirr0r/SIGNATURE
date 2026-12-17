@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-07",
+  "method": "Windows Computer Use screenshot and accessibility tree",
+  "verified": [
+    "Standalone opens the six-module Creative Studio panel",
+    "All seven Studio selectors and recipe/randomization controls visible",
+    "Previously accepted score recalled",
+    "Stereo WAV export control present"
+  ],
+  "not_verified": [
+    "Recipe click test interrupted by user activity",
+    "Full interactive workflow",
+    "Listening quality",
+    "Screen-reader navigation"
+  ]
+}

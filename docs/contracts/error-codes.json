@@ -1,0 +1,107 @@
+[
+  {
+    "code": "E_PARSE_UNKNOWN",
+    "meaning": "Unrecognized directive or phrase",
+    "behavior": "Retain input and identify unresolved span."
+  },
+  {
+    "code": "E_CONSTRAINT_CONFLICT",
+    "meaning": "Incompatible explicit requirements",
+    "behavior": "Show conflicting sources and block affected generation."
+  },
+  {
+    "code": "E_METER_GROUPS",
+    "meaning": "Grouping does not sum to numerator",
+    "behavior": "Correct groups without changing the accepted score."
+  },
+  {
+    "code": "E_TIME_LIMIT",
+    "meaning": "Rational/repeat/event complexity exceeds bound",
+    "behavior": "Reduce complexity or revise supported limits."
+  },
+  {
+    "code": "E_TEMPO_UNIT",
+    "meaning": "BPM unit missing or ambiguous",
+    "behavior": "Display proposed beat unit for confirmation."
+  },
+  {
+    "code": "E_ROSTER_MISMATCH",
+    "meaning": "Candidate includes missing or extra part",
+    "behavior": "Reject candidate and preserve roster."
+  },
+  {
+    "code": "E_LOCK_VIOLATION",
+    "meaning": "Protected material would change",
+    "behavior": "Reject or request explicit unlock."
+  },
+  {
+    "code": "E_SCOPE_VIOLATION",
+    "meaning": "Patch escapes authorized parts/ranges",
+    "behavior": "Reject tool operation."
+  },
+  {
+    "code": "E_STALE_REVISION",
+    "meaning": "Candidate based on an older revision",
+    "behavior": "Rebase explicitly or regenerate candidate."
+  },
+  {
+    "code": "E_EXPORT_LOSS",
+    "meaning": "Exact conversion is not representable",
+    "behavior": "Show quantization/metadata limitations; require approval."
+  },
+  {
+    "code": "E_EXPORT_IO",
+    "meaning": "Write or atomic publication failed",
+    "behavior": "Keep staging incomplete and preserve prior outputs."
+  },
+  {
+    "code": "E_CAPABILITY_MISSING",
+    "meaning": "Required operator/profile is unavailable",
+    "behavior": "Open scoped Workshop request or choose a supported operation."
+  },
+  {
+    "code": "E_PACKAGE_UNTRUSTED",
+    "meaning": "Invalid digest/path/dependency/approval",
+    "behavior": "Block install and show reason."
+  },
+  {
+    "code": "E_PROVIDER_AUTH",
+    "meaning": "Provider credential rejected",
+    "behavior": "Stop retrying and offer credential settings."
+  },
+  {
+    "code": "E_PROVIDER_BUDGET",
+    "meaning": "Budget unavailable/exhausted",
+    "behavior": "Preserve local mode and existing arrangement."
+  },
+  {
+    "code": "E_PROVIDER_REFUSAL",
+    "meaning": "Provider declined request",
+    "behavior": "Show outcome without bypassing safeguards."
+  },
+  {
+    "code": "E_PROVIDER_INCOMPLETE",
+    "meaning": "Incomplete or invalid structured response",
+    "behavior": "Bounded repair or fail safely."
+  },
+  {
+    "code": "E_JOB_CANCELLED",
+    "meaning": "Job cancelled or grant revoked",
+    "behavior": "Late results cannot commit."
+  },
+  {
+    "code": "E_HOST_CONTEXT",
+    "meaning": "Host timing unavailable or inconsistent",
+    "behavior": "Switch only through explicit preview-mode choice."
+  },
+  {
+    "code": "E_GRAPHICS_UNAVAILABLE",
+    "meaning": "WebGL/runtime unavailable",
+    "behavior": "Provide non-3D editing and recovery controls."
+  },
+  {
+    "code": "E_STATE_CORRUPT",
+    "meaning": "Project integrity/schema failure",
+    "behavior": "Open recovery/read-only path; do not truncate silently."
+  }
+]
